@@ -1,0 +1,355 @@
+.instrument {
+  border:1px solid var(--line);
+  border-top:2px solid #5082a0;
+  border-radius:5px;
+  padding:clamp(14px,2.3vw,30px);
+  background:white;
+  min-width:0;
+}
+
+.architecture-evolution {
+  margin-top: clamp(28px, 4vw, 52px);
+  max-width: 980px;
+}
+
+.architecture-evolution h3 {
+  margin: 0 0 16px;
+  font: normal clamp(24px, 2.4vw, 34px)/1.16 var(--serif);
+  letter-spacing: -.04em;
+}
+
+.instrument-title {
+  display:flex;
+  align-items:baseline;
+  flex-wrap:wrap;
+  gap:7px 15px;
+  justify-content:space-between;
+}
+
+.instrument-title h3 {
+  margin:0;
+  font:normal clamp(24px,2.4vw,34px)/1.16 var(--serif);
+  letter-spacing:-.04em;
+}
+
+.instrument-title h3 span,.instrument-title>span {
+  color:var(--muted);
+}
+
+.instrument-title>span {
+  font-size:.85rem;
+}
+
+.measurements {
+  display:flex;
+  flex-wrap:wrap;
+  gap:14px clamp(18px,4vw,64px);
+  border-block:1px solid var(--line);
+  padding:14px 0;
+  margin:18px 0;
+}
+
+.measurements dt {
+  font-size:.78rem;
+  color:var(--muted);
+}
+
+.measurements dd {
+  margin:2px 0 0;
+  font:normal 1.68rem var(--serif);
+  font-variant-numeric:tabular-nums;
+}
+
+.map-intro { color: var(--muted); font-size: .9rem; margin: 0; }
+.block-map { margin: 16px 0 22px; }
+.map-band {
+  display: grid;
+  grid-template-columns: 80px repeat(var(--columns), minmax(0, 1fr));
+  gap: 2px;
+  align-items: stretch;
+}
+.map-band ~ .map-band { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 12px; }
+.map-column, .map-labels {
+  display: grid;
+  grid-template-rows: 25px 24px 28px;
+  align-items: stretch;
+}
+.map-labels { font-size: .8rem; color: var(--muted); }
+.map-labels span { display: flex; align-items: center; }
+button.map-column {
+  border: 1px solid #c5d5df;
+  border-radius: 4px;
+  background: white;
+  color: var(--ink);
+  padding: 0;
+  min-width: 0;
+  font: 500 .82rem var(--mono);
+}
+.map-column > span { display: grid; place-items: center; }
+.map-id { background: #edf3f6; color: #24465c; border-radius: 3px 3px 0 0; }
+.map-retained { color: #334e5c; font: .78rem var(--sans); }
+.map-count { font-weight: 650; border-radius: 0 0 3px 3px; }
+.map-count.pruned {
+  background: repeating-linear-gradient(135deg,#fff,#fff 4px,#e1e9ed 4px,#e1e9ed 5px);
+  color: #384f5b;
+}
+.map-count.unknown { background: #f3f5f6; color: #435b69; }
+button.map-column[aria-pressed="true"], button.map-column:hover { background: white; border-color: #27658c; }
+.map-column[aria-pressed="true"] { outline: 2px solid #27658c; outline-offset: -1px; }
+.map-column[aria-pressed="true"] .map-id { background: #245575; color: #fff; }
+.map-column:focus-visible { outline: 3px solid #154d75; outline-offset: 1px; z-index: 1; }
+.k1 {
+  background:#d6e8f2;
+  color:#203f54;
+}
+
+.k2 {
+  background:#a4cfe4;
+  color:#19394d;
+}
+
+.k3 {
+  background:#266c99;
+  color:white;
+}
+
+.k4,.k5 {
+  background:#193c65;
+  color:white;
+}
+
+.block-readout {
+  display:flex;
+  align-items:center;
+  gap:20px;
+  flex-wrap:wrap;
+  padding:16px 0 4px;
+}
+
+.block-readout small {
+  color:var(--muted);
+}
+
+.trace {
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.trace span {
+  background:var(--wash);
+  border:1px solid #80a3b8;
+  border-radius:4px;
+  display:inline-flex;
+  align-items:baseline;
+  gap:4px;
+  padding:5px 8px;
+  font-family:var(--serif);
+}
+
+.trace small {
+  font:normal .73rem var(--sans);
+}
+
+.aggregate {
+  max-width:820px;
+}
+
+.aggregate>div {
+  display:grid;
+  grid-template-columns:130px 1fr 30px;
+  align-items:center;
+  gap:9px;
+  font-size:.87rem;
+  margin:6px 0;
+}
+
+.aggregate i {
+  height:14px;
+  background:var(--bar);
+}
+
+.aggregate b {
+  text-align:right;
+}
+
+.plot-layout {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(180px,.33fr);
+  gap:26px;
+}
+
+.scatter svg {
+  display:block;
+  width:100%;
+  height:auto;
+}
+
+.scatter text {
+  fill:#334f60;
+  font:13px var(--sans);
+}
+
+.point {
+  cursor:pointer;
+}
+
+.point text {
+  font-weight:600;
+}
+
+.m0 {
+  fill:#617889;
+}
+
+.m1 {
+  fill:#a56836;
+}
+
+.m2 {
+  fill:#24638b;
+}
+
+.legend {
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+}
+
+.legend button {
+  font-size:.85rem;
+}
+
+.legend button[aria-pressed=false] {
+  text-decoration:line-through;
+  color:#657b87;
+}
+
+.plot-side {
+  align-self:center;
+}
+
+.plot-readout {
+  font-size:.9rem;
+  min-height:3em;
+  color:var(--muted);
+}
+
+.heatmap {
+  display:grid;
+  grid-template-columns:repeat(14,minmax(0,1fr));
+  gap:4px;
+}
+
+.heat-cell {
+  text-align:center;
+}
+
+.heat-cell small {
+  font: .8rem var(--mono);
+  color:var(--muted);
+}
+
+.heat-cell b {
+  display:block;
+  border-radius:2px;
+  padding:8px 0;
+  margin-top:4px;
+}
+
+.plot-pair {
+  margin-top:30px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:32px;
+}
+
+.plot-pair img {
+  max-height:320px;
+  object-fit:contain;
+}
+
+.data-detail .source-figure {
+  max-width:900px;
+}
+
+@media(max-width:760px) {
+  .measurements {
+    gap:12px 20px;
+  }
+  .measurements dd {
+    font-size:1.45rem;
+  }
+  .plot-layout,.plot-pair {
+    grid-template-columns:1fr;
+    gap:12px;
+  }
+  .heatmap {
+    grid-template-columns:repeat(7,1fr);
+    row-gap:8px;
+  }
+  .aggregate>div {
+    grid-template-columns:100px 1fr 24px;
+  }
+  .plot-readout {
+    min-height:0;
+  }
+  .controls label {
+    max-width:100%;
+  }
+}
+
+@media(max-width:520px) {
+  .measurements {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px 18px;
+  }
+  .plot-side .legend {
+    margin-top:6px;
+  }
+  .controls > label {
+    min-width:0;
+  }
+  .controls #arch-config {
+    width:100%;
+  }
+}
+
+.budget-matrix {
+  max-width: 690px;
+  margin-top: 18px;
+}
+
+.budget-matrix td {
+  padding: 2px 4px;
+  text-align: center;
+}
+
+.budget-matrix thead th:not(:first-child) {
+  text-align: center;
+}
+
+.budget-matrix button {
+  width: 100%;
+  min-width: 44px;
+  font-variant-numeric: tabular-nums;
+}
+
+.budget-matrix caption {
+  max-width: 70ch;
+}
+
+.study-table .chosen-run > * {
+  background: #e6f0f6;
+}
+
+.study-table .chosen-run > :first-child {
+  box-shadow: inset 3px 0 var(--blue);
+}
+
+.trace {
+  flex-wrap: wrap;
+  max-width: 100%;
+  row-gap: .4rem;
+}

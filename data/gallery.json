@@ -1,0 +1,1222 @@
+{
+  "qwen": [
+    {
+      "id": "fig5-1",
+      "order": 1,
+      "protocolId": "qwen-image",
+      "slug": "deer",
+      "label": "Paper-cut deer",
+      "prompt": "A layered paper-cut illustration of a white deer beside a stream in a deep green forest, featuring overlapping trees, crisp edges, subtle shadows, and a golden sun.",
+      "source": "Figure 5, prompt 1",
+      "images": {
+        "qwenimage": {
+          "src": "./assets/gallery/deer/qwenimage.png",
+          "preview": "./assets/gallery/deer/qwenimage-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "White deer among layered green paper trees beside a stream"
+        },
+        "tinyfusion": {
+          "src": "./assets/gallery/deer/tinyfusion.png",
+          "preview": "./assets/gallery/deer/tinyfusion-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "White deer among layered green paper trees beside a stream"
+        },
+        "tinyloop": {
+          "src": "./assets/gallery/deer/tinyloop.png",
+          "preview": "./assets/gallery/deer/tinyloop-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "White deer among layered green paper trees beside a stream"
+        }
+      }
+    },
+    {
+      "id": "fig5-2",
+      "order": 2,
+      "protocolId": "qwen-image",
+      "slug": "morning",
+      "label": "Café sign",
+      "prompt": "A realistic street photograph of a neighborhood cafe with a dark green sign reading exactly “MORNING BREW” in cream capital letters, a bicycle, potted plants, and warm morning sunlight.",
+      "source": "Figure 5, prompt 2",
+      "images": {
+        "qwenimage": {
+          "src": "./assets/gallery/morning/qwenimage.png",
+          "preview": "./assets/gallery/morning/qwenimage-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "A street café with a green storefront sign reading MORNING BREW"
+        },
+        "tinyfusion": {
+          "src": "./assets/gallery/morning/tinyfusion.png",
+          "preview": "./assets/gallery/morning/tinyfusion-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "A street café with a green storefront sign, with distorted lettering"
+        },
+        "tinyloop": {
+          "src": "./assets/gallery/morning/tinyloop.png",
+          "preview": "./assets/gallery/morning/tinyloop-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "A street café with a green storefront sign reading MORNING BREW"
+        }
+      }
+    },
+    {
+      "id": "fig5-3",
+      "order": 3,
+      "protocolId": "qwen-image",
+      "slug": "temple",
+      "label": "Mountain temple",
+      "prompt": "A Japanese mountain temple framed by red maple leaves, with stone steps leading to an ornate wooden gate, glowing lanterns, and soft morning mist. Atmospheric travel photography.",
+      "source": "Figure 5, prompt 3",
+      "images": {
+        "qwenimage": {
+          "src": "./assets/gallery/temple/qwenimage.png",
+          "preview": "./assets/gallery/temple/qwenimage-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Stone steps leading to a temple amid red maple trees"
+        },
+        "tinyfusion": {
+          "src": "./assets/gallery/temple/tinyfusion.png",
+          "preview": "./assets/gallery/temple/tinyfusion-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Stone steps leading to a temple amid red maple trees"
+        },
+        "tinyloop": {
+          "src": "./assets/gallery/temple/tinyloop.png",
+          "preview": "./assets/gallery/temple/tinyloop-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Stone steps leading to a temple amid red maple trees"
+        }
+      }
+    },
+    {
+      "id": "fig5-4",
+      "order": 4,
+      "protocolId": "qwen-image",
+      "slug": "bird",
+      "label": "Birds and nest",
+      "prompt": "A wildlife photograph of exactly two small blue birds perched on opposite sides of a woven nest containing exactly three pale eggs. All birds and eggs are clearly visible, with soft natural light and a blurred forest background.",
+      "source": "Figure 5, prompt 4",
+      "images": {
+        "qwenimage": {
+          "src": "./assets/gallery/bird/qwenimage.png",
+          "preview": "./assets/gallery/bird/qwenimage-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Two blue birds and a woven nest with pale eggs"
+        },
+        "tinyfusion": {
+          "src": "./assets/gallery/bird/tinyfusion.png",
+          "preview": "./assets/gallery/bird/tinyfusion-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Two blue birds and a woven nest with pale eggs"
+        },
+        "tinyloop": {
+          "src": "./assets/gallery/bird/tinyloop.png",
+          "preview": "./assets/gallery/bird/tinyloop-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Two blue birds and a woven nest with pale eggs"
+        }
+      }
+    },
+    {
+      "id": "fig9-1",
+      "order": 5,
+      "protocolId": "qwen-image",
+      "slug": "botanical_book_cover",
+      "label": "Botanical book",
+      "prompt": "A beautifully designed botanical book cover with layered cream wildflowers and dark green leaves against a muted coral background. The title “WILD BLOOM” appears clearly in large ivory serif letters. Fine printed texture, graceful botanical illustration and generous space around the lettering.",
+      "source": "Figure 9, prompt 1",
+      "images": {
+        "qwenimage": {
+          "src": "./assets/gallery/botanical_book_cover/qwenimage.png",
+          "preview": "./assets/gallery/botanical_book_cover/qwenimage-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Floral book cover with ivory lettering on coral"
+        },
+        "tinyfusion": {
+          "src": "./assets/gallery/botanical_book_cover/tinyfusion.png",
+          "preview": "./assets/gallery/botanical_book_cover/tinyfusion-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Floral book cover with ivory lettering on coral"
+        },
+        "tinyloop": {
+          "src": "./assets/gallery/botanical_book_cover/tinyloop.png",
+          "preview": "./assets/gallery/botanical_book_cover/tinyloop-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Floral book cover with ivory lettering on coral"
+        }
+      }
+    },
+    {
+      "id": "fig9-2",
+      "order": 6,
+      "protocolId": "qwen-image",
+      "slug": "coffee_bag",
+      "label": "Coffee bag",
+      "prompt": "A studio photograph of a matte cream coffee bag with a deep green label reading exactly “NORTH” in large clean capital letters. A simple mountain illustration sits beneath the word. Soft directional light, natural paper texture and a few coffee beans on pale stone.",
+      "source": "Figure 9, prompt 2",
+      "images": {
+        "qwenimage": {
+          "src": "./assets/gallery/coffee_bag/qwenimage.png",
+          "preview": "./assets/gallery/coffee_bag/qwenimage-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Cream coffee bag with a green mountain label"
+        },
+        "tinyfusion": {
+          "src": "./assets/gallery/coffee_bag/tinyfusion.png",
+          "preview": "./assets/gallery/coffee_bag/tinyfusion-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Cream coffee bag with a green mountain label"
+        },
+        "tinyloop": {
+          "src": "./assets/gallery/coffee_bag/tinyloop.png",
+          "preview": "./assets/gallery/coffee_bag/tinyloop-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Cream coffee bag with a green mountain label"
+        }
+      }
+    },
+    {
+      "id": "fig9-3",
+      "order": 7,
+      "protocolId": "qwen-image",
+      "slug": "rabbit",
+      "label": "Rabbit in a boot",
+      "prompt": "A small brown rabbit peeking out of a weathered green gardening boot beside flowering chamomile. The boot rests on a rough wooden step with a few scattered petals. Soft morning light, realistic fur and leather, close natural photography with a playful mood.",
+      "source": "Figure 9, prompt 3",
+      "images": {
+        "qwenimage": {
+          "src": "./assets/gallery/rabbit/qwenimage.png",
+          "preview": "./assets/gallery/rabbit/qwenimage-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Rabbit beside flowers and a green gardening boot"
+        },
+        "tinyfusion": {
+          "src": "./assets/gallery/rabbit/tinyfusion.png",
+          "preview": "./assets/gallery/rabbit/tinyfusion-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Rabbit beside flowers and a green gardening boot"
+        },
+        "tinyloop": {
+          "src": "./assets/gallery/rabbit/tinyloop.png",
+          "preview": "./assets/gallery/rabbit/tinyloop-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Rabbit beside flowers and a green gardening boot"
+        }
+      }
+    },
+    {
+      "id": "fig9-4",
+      "order": 8,
+      "protocolId": "qwen-image",
+      "slug": "red_panda",
+      "label": "Red panda",
+      "prompt": "A red panda resting along a mossy branch, its striped tail hanging into the foreground. Soft light filters through the green canopy and reveals its rust-colored fur and alert face. Eye-level wildlife photography, intimate framing and a gently blurred forest background.",
+      "source": "Figure 9, prompt 4",
+      "images": {
+        "qwenimage": {
+          "src": "./assets/gallery/red_panda/qwenimage.png",
+          "preview": "./assets/gallery/red_panda/qwenimage-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Red panda resting on a moss-covered branch"
+        },
+        "tinyfusion": {
+          "src": "./assets/gallery/red_panda/tinyfusion.png",
+          "preview": "./assets/gallery/red_panda/tinyfusion-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Red panda resting on a moss-covered branch"
+        },
+        "tinyloop": {
+          "src": "./assets/gallery/red_panda/tinyloop.png",
+          "preview": "./assets/gallery/red_panda/tinyloop-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Red panda resting on a moss-covered branch"
+        }
+      }
+    },
+    {
+      "id": "fig9-5",
+      "order": 9,
+      "protocolId": "qwen-image",
+      "slug": "man_with_spectacles",
+      "label": "Man with spectacles",
+      "prompt": "An intimate portrait of a man with silver hair and round wire spectacles, seated beside a tall window. The shadow of a sheer curtain falls gently across his navy sweater. Direct eye contact, restrained black-and-white photography, luminous skin tones and a softly blurred room.",
+      "source": "Figure 9, prompt 5",
+      "images": {
+        "qwenimage": {
+          "src": "./assets/gallery/man_with_spectacles/qwenimage.png",
+          "preview": "./assets/gallery/man_with_spectacles/qwenimage-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Silver-haired man wearing glasses beside a window"
+        },
+        "tinyfusion": {
+          "src": "./assets/gallery/man_with_spectacles/tinyfusion.png",
+          "preview": "./assets/gallery/man_with_spectacles/tinyfusion-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Silver-haired man wearing glasses beside a window"
+        },
+        "tinyloop": {
+          "src": "./assets/gallery/man_with_spectacles/tinyloop.png",
+          "preview": "./assets/gallery/man_with_spectacles/tinyloop-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Silver-haired man wearing glasses beside a window"
+        }
+      }
+    },
+    {
+      "id": "fig9-6",
+      "order": 10,
+      "protocolId": "qwen-image",
+      "slug": "woman",
+      "label": "Woman in profile",
+      "prompt": "A fashion portrait of a woman with a short platinum bob and a sculptural pearl earring, photographed in profile against pale lavender. A soft rim light defines her jaw and the clean silhouette of her black collar. Minimal composition, realistic skin, delicate pearlescent highlights.",
+      "source": "Figure 9, prompt 6",
+      "images": {
+        "qwenimage": {
+          "src": "./assets/gallery/woman/qwenimage.png",
+          "preview": "./assets/gallery/woman/qwenimage-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Profile portrait with a platinum bob and an earring"
+        },
+        "tinyfusion": {
+          "src": "./assets/gallery/woman/tinyfusion.png",
+          "preview": "./assets/gallery/woman/tinyfusion-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Profile portrait with a platinum bob and an earring"
+        },
+        "tinyloop": {
+          "src": "./assets/gallery/woman/tinyloop.png",
+          "preview": "./assets/gallery/woman/tinyloop-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Profile portrait with a platinum bob and an earring"
+        }
+      }
+    },
+    {
+      "id": "fig9-7",
+      "order": 11,
+      "protocolId": "qwen-image",
+      "slug": "raspberry_mille_feuille",
+      "label": "Mille-feuille",
+      "prompt": "A raspberry mille-feuille on a pale ceramic plate, with crisp pastry layers, ivory cream and a few fresh berries. Soft light from the side reveals powdered sugar and delicate flakes. Close food photography, a muted rose-colored tablecloth and an elegant off-center arrangement.",
+      "source": "Figure 9, prompt 7",
+      "images": {
+        "qwenimage": {
+          "src": "./assets/gallery/raspberry_mille_feuille/qwenimage.png",
+          "preview": "./assets/gallery/raspberry_mille_feuille/qwenimage-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Layered pastry and raspberries on a plate"
+        },
+        "tinyfusion": {
+          "src": "./assets/gallery/raspberry_mille_feuille/tinyfusion.png",
+          "preview": "./assets/gallery/raspberry_mille_feuille/tinyfusion-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Layered pastry and raspberries on a plate"
+        },
+        "tinyloop": {
+          "src": "./assets/gallery/raspberry_mille_feuille/tinyloop.png",
+          "preview": "./assets/gallery/raspberry_mille_feuille/tinyloop-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Layered pastry and raspberries on a plate"
+        }
+      }
+    },
+    {
+      "id": "fig9-8",
+      "order": 12,
+      "protocolId": "qwen-image",
+      "slug": "sourdough",
+      "label": "Sourdough",
+      "prompt": "A freshly cut sourdough loaf on a flour-dusted linen cloth, with a small dish of golden butter and a wooden knife nearby. The crust and airy crumb are clearly visible. Warm side-lit food photography, natural brown-and-cream tones and rich rustic texture.",
+      "source": "Figure 9, prompt 8",
+      "images": {
+        "qwenimage": {
+          "src": "./assets/gallery/sourdough/qwenimage.png",
+          "preview": "./assets/gallery/sourdough/qwenimage-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "A cut loaf of bread with butter"
+        },
+        "tinyfusion": {
+          "src": "./assets/gallery/sourdough/tinyfusion.png",
+          "preview": "./assets/gallery/sourdough/tinyfusion-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "A cut loaf of bread with butter"
+        },
+        "tinyloop": {
+          "src": "./assets/gallery/sourdough/tinyloop.png",
+          "preview": "./assets/gallery/sourdough/tinyloop-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "A cut loaf of bread with butter"
+        }
+      }
+    },
+    {
+      "id": "fig9-9",
+      "order": 13,
+      "protocolId": "qwen-image",
+      "slug": "cranes",
+      "label": "Cranes",
+      "prompt": "An elegant ink-and-wash painting of two cranes standing among reeds in shallow water. Fine black brush lines define their feathers, with restrained red accents on their heads. Generous pale paper space, subtle gray washes and a calm asymmetrical composition.",
+      "source": "Figure 9, prompt 9",
+      "images": {
+        "qwenimage": {
+          "src": "./assets/gallery/cranes/qwenimage.png",
+          "preview": "./assets/gallery/cranes/qwenimage-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Two ink-painted cranes on pale paper"
+        },
+        "tinyfusion": {
+          "src": "./assets/gallery/cranes/tinyfusion.png",
+          "preview": "./assets/gallery/cranes/tinyfusion-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Two ink-painted cranes on pale paper"
+        },
+        "tinyloop": {
+          "src": "./assets/gallery/cranes/tinyloop.png",
+          "preview": "./assets/gallery/cranes/tinyloop-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Two ink-painted cranes on pale paper"
+        }
+      }
+    },
+    {
+      "id": "fig9-10",
+      "order": 14,
+      "protocolId": "qwen-image",
+      "slug": "fox_shrine",
+      "label": "Fox shrine",
+      "prompt": "A large ivory fox with a flowing tail curled around a small mossy shrine in a secluded forest. Tiny lanterns illuminate the stone steps, and blue fireflies drift between the trees. Painterly fantasy art, gentle expression, luminous fur and a quiet protective mood.",
+      "source": "Figure 9, prompt 10",
+      "images": {
+        "qwenimage": {
+          "src": "./assets/gallery/fox_shrine/qwenimage.png",
+          "preview": "./assets/gallery/fox_shrine/qwenimage-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Ivory fox beside a forest shrine"
+        },
+        "tinyfusion": {
+          "src": "./assets/gallery/fox_shrine/tinyfusion.png",
+          "preview": "./assets/gallery/fox_shrine/tinyfusion-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Ivory fox beside a forest shrine"
+        },
+        "tinyloop": {
+          "src": "./assets/gallery/fox_shrine/tinyloop.png",
+          "preview": "./assets/gallery/fox_shrine/tinyloop-preview.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Ivory fox beside a forest shrine"
+        }
+      }
+    }
+  ],
+  "dit": [
+    {
+      "id": "01",
+      "sourceId": "fig10-01",
+      "order": 1,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Spotted big cat facing the camera",
+      "src": "./assets/gallery/dit/01.png",
+      "preview": "./assets/gallery/dit/01-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "02",
+      "sourceId": "fig10-02",
+      "order": 2,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Green valley below snowy mountain peaks",
+      "src": "./assets/gallery/dit/02.png",
+      "preview": "./assets/gallery/dit/02-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "03",
+      "sourceId": "fig10-03",
+      "order": 3,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Orange-and-black butterfly on flowers",
+      "src": "./assets/gallery/dit/03.png",
+      "preview": "./assets/gallery/dit/03-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "04",
+      "sourceId": "fig10-04",
+      "order": 4,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Black and silver camera",
+      "src": "./assets/gallery/dit/04.png",
+      "preview": "./assets/gallery/dit/04-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "05",
+      "sourceId": "fig10-05",
+      "order": 5,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Orange bell pepper",
+      "src": "./assets/gallery/dit/05.png",
+      "preview": "./assets/gallery/dit/05-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "06",
+      "sourceId": "fig10-06",
+      "order": 6,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Gray owl facing forward",
+      "src": "./assets/gallery/dit/06.png",
+      "preview": "./assets/gallery/dit/06-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "07",
+      "sourceId": "fig10-07",
+      "order": 7,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Sailing ship with red and cream sails",
+      "src": "./assets/gallery/dit/07.png",
+      "preview": "./assets/gallery/dit/07-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "08",
+      "sourceId": "fig10-08",
+      "order": 8,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Red mushroom with white spots",
+      "src": "./assets/gallery/dit/08.png",
+      "preview": "./assets/gallery/dit/08-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "09",
+      "sourceId": "fig10-09",
+      "order": 9,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Bright green frog facing forward",
+      "src": "./assets/gallery/dit/09.png",
+      "preview": "./assets/gallery/dit/09-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "10",
+      "sourceId": "fig10-10",
+      "order": 10,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Striped hot-air balloon in a blue sky",
+      "src": "./assets/gallery/dit/10.png",
+      "preview": "./assets/gallery/dit/10-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "11",
+      "sourceId": "fig10-11",
+      "order": 11,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Black-and-white dog with a red scarf",
+      "src": "./assets/gallery/dit/11.png",
+      "preview": "./assets/gallery/dit/11-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "12",
+      "sourceId": "fig10-12",
+      "order": 12,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "White domed stupa beneath prayer flags",
+      "src": "./assets/gallery/dit/12.png",
+      "preview": "./assets/gallery/dit/12-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "13",
+      "sourceId": "fig10-13",
+      "order": 13,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Strawberry in sunlight",
+      "src": "./assets/gallery/dit/13.png",
+      "preview": "./assets/gallery/dit/13-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "14",
+      "sourceId": "fig10-14",
+      "order": 14,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Penguin in profile",
+      "src": "./assets/gallery/dit/14.png",
+      "preview": "./assets/gallery/dit/14-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "15",
+      "sourceId": "fig10-15",
+      "order": 15,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Red lipstick in a silver tube",
+      "src": "./assets/gallery/dit/15.png",
+      "preview": "./assets/gallery/dit/15-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "16",
+      "sourceId": "fig10-16",
+      "order": 16,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Dark primate with a white face",
+      "src": "./assets/gallery/dit/16.png",
+      "preview": "./assets/gallery/dit/16-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "17",
+      "sourceId": "fig10-17",
+      "order": 17,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "White-headed eagle in profile",
+      "src": "./assets/gallery/dit/17.png",
+      "preview": "./assets/gallery/dit/17-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "18",
+      "sourceId": "fig10-18",
+      "order": 18,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Close-up of a green apple",
+      "src": "./assets/gallery/dit/18.png",
+      "preview": "./assets/gallery/dit/18-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "19",
+      "sourceId": "fig10-19",
+      "order": 19,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Small fox with upright ears",
+      "src": "./assets/gallery/dit/19.png",
+      "preview": "./assets/gallery/dit/19-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "20",
+      "sourceId": "fig10-20",
+      "order": 20,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "White passenger train in a station",
+      "src": "./assets/gallery/dit/20.png",
+      "preview": "./assets/gallery/dit/20-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "21",
+      "sourceId": "fig10-21",
+      "order": 21,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "White daisy with an orange center",
+      "src": "./assets/gallery/dit/21.png",
+      "preview": "./assets/gallery/dit/21-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "22",
+      "sourceId": "fig10-22",
+      "order": 22,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Shark in blue water",
+      "src": "./assets/gallery/dit/22.png",
+      "preview": "./assets/gallery/dit/22-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "23",
+      "sourceId": "fig10-23",
+      "order": 23,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Glass hourglass with brown sand",
+      "src": "./assets/gallery/dit/23.png",
+      "preview": "./assets/gallery/dit/23-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "24",
+      "sourceId": "fig10-24",
+      "order": 24,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Rabbit in grass",
+      "src": "./assets/gallery/dit/24.png",
+      "preview": "./assets/gallery/dit/24-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "25",
+      "sourceId": "fig10-25",
+      "order": 25,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Clipped hedge maze",
+      "src": "./assets/gallery/dit/25.png",
+      "preview": "./assets/gallery/dit/25-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "26",
+      "sourceId": "fig10-26",
+      "order": 26,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Crane with a red and white head",
+      "src": "./assets/gallery/dit/26.png",
+      "preview": "./assets/gallery/dit/26-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "27",
+      "sourceId": "fig10-27",
+      "order": 27,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Cheeseburger in a bun",
+      "src": "./assets/gallery/dit/27.png",
+      "preview": "./assets/gallery/dit/27-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "28",
+      "sourceId": "fig10-28",
+      "order": 28,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Beetle on a green leaf",
+      "src": "./assets/gallery/dit/28.png",
+      "preview": "./assets/gallery/dit/28-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "29",
+      "sourceId": "fig10-29",
+      "order": 29,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Red postbox",
+      "src": "./assets/gallery/dit/29.png",
+      "preview": "./assets/gallery/dit/29-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "30",
+      "sourceId": "fig10-30",
+      "order": 30,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Red panda facing forward",
+      "src": "./assets/gallery/dit/30.png",
+      "preview": "./assets/gallery/dit/30-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "31",
+      "sourceId": "fig10-31",
+      "order": 31,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Purple sea star on rocks",
+      "src": "./assets/gallery/dit/31.png",
+      "preview": "./assets/gallery/dit/31-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "32",
+      "sourceId": "fig10-32",
+      "order": 32,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Cup of coffee with leaf-shaped foam",
+      "src": "./assets/gallery/dit/32.png",
+      "preview": "./assets/gallery/dit/32-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "33",
+      "sourceId": "fig10-33",
+      "order": 33,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Brown bear facing forward",
+      "src": "./assets/gallery/dit/33.png",
+      "preview": "./assets/gallery/dit/33-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "34",
+      "sourceId": "fig10-34",
+      "order": 34,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Green snake in profile",
+      "src": "./assets/gallery/dit/34.png",
+      "preview": "./assets/gallery/dit/34-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "35",
+      "sourceId": "fig10-35",
+      "order": 35,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Beach beneath a blue sky",
+      "src": "./assets/gallery/dit/35.png",
+      "preview": "./assets/gallery/dit/35-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "36",
+      "sourceId": "fig10-36",
+      "order": 36,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Yellow flower",
+      "src": "./assets/gallery/dit/36.png",
+      "preview": "./assets/gallery/dit/36-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "37",
+      "sourceId": "fig10-37",
+      "order": 37,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Silver and orange helmet",
+      "src": "./assets/gallery/dit/37.png",
+      "preview": "./assets/gallery/dit/37-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "38",
+      "sourceId": "fig10-38",
+      "order": 38,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Dark ferret in profile",
+      "src": "./assets/gallery/dit/38.png",
+      "preview": "./assets/gallery/dit/38-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "39",
+      "sourceId": "fig10-39",
+      "order": 39,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Green artichoke",
+      "src": "./assets/gallery/dit/39.png",
+      "preview": "./assets/gallery/dit/39-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "40",
+      "sourceId": "fig10-40",
+      "order": 40,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Small gray bird perched on a twig",
+      "src": "./assets/gallery/dit/40.png",
+      "preview": "./assets/gallery/dit/40-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "41",
+      "sourceId": "fig10-41",
+      "order": 41,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Bright multicolored parrot",
+      "src": "./assets/gallery/dit/41.png",
+      "preview": "./assets/gallery/dit/41-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "42",
+      "sourceId": "fig10-42",
+      "order": 42,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "White cauliflower in green leaves",
+      "src": "./assets/gallery/dit/42.png",
+      "preview": "./assets/gallery/dit/42-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "43",
+      "sourceId": "fig10-43",
+      "order": 43,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Horned sheep facing forward",
+      "src": "./assets/gallery/dit/43.png",
+      "preview": "./assets/gallery/dit/43-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "44",
+      "sourceId": "fig10-44",
+      "order": 44,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Stone arched viaduct above grass",
+      "src": "./assets/gallery/dit/44.png",
+      "preview": "./assets/gallery/dit/44-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "45",
+      "sourceId": "fig10-45",
+      "order": 45,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Pale dessert with green garnish",
+      "src": "./assets/gallery/dit/45.png",
+      "preview": "./assets/gallery/dit/45-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "46",
+      "sourceId": "fig10-46",
+      "order": 46,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Black swan on water",
+      "src": "./assets/gallery/dit/46.png",
+      "preview": "./assets/gallery/dit/46-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "47",
+      "sourceId": "fig10-47",
+      "order": 47,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Metallic green beetle",
+      "src": "./assets/gallery/dit/47.png",
+      "preview": "./assets/gallery/dit/47-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "48",
+      "sourceId": "fig10-48",
+      "order": 48,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Wooden mortar and pestle",
+      "src": "./assets/gallery/dit/48.png",
+      "preview": "./assets/gallery/dit/48-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "49",
+      "sourceId": "fig10-49",
+      "order": 49,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Koala perched in a tree",
+      "src": "./assets/gallery/dit/49.png",
+      "preview": "./assets/gallery/dit/49-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "50",
+      "sourceId": "fig10-50",
+      "order": 50,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Pineapple standing upright",
+      "src": "./assets/gallery/dit/50.png",
+      "preview": "./assets/gallery/dit/50-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "51",
+      "sourceId": "fig10-51",
+      "order": 51,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Gray wolf in profile",
+      "src": "./assets/gallery/dit/51.png",
+      "preview": "./assets/gallery/dit/51-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "52",
+      "sourceId": "fig10-52",
+      "order": 52,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Rocky mountain summit",
+      "src": "./assets/gallery/dit/52.png",
+      "preview": "./assets/gallery/dit/52-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "53",
+      "sourceId": "fig10-53",
+      "order": 53,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Yellow butterfly on purple flowers",
+      "src": "./assets/gallery/dit/53.png",
+      "preview": "./assets/gallery/dit/53-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "54",
+      "sourceId": "fig10-54",
+      "order": 54,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Glowing table lamp",
+      "src": "./assets/gallery/dit/54.png",
+      "preview": "./assets/gallery/dit/54-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "55",
+      "sourceId": "fig10-55",
+      "order": 55,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Close-up of a gray cat",
+      "src": "./assets/gallery/dit/55.png",
+      "preview": "./assets/gallery/dit/55-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "56",
+      "sourceId": "fig10-56",
+      "order": 56,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Pile of oranges",
+      "src": "./assets/gallery/dit/56.png",
+      "preview": "./assets/gallery/dit/56-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "57",
+      "sourceId": "fig10-57",
+      "order": 57,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Shorebird standing on a rock",
+      "src": "./assets/gallery/dit/57.png",
+      "preview": "./assets/gallery/dit/57-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "58",
+      "sourceId": "fig10-58",
+      "order": 58,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Hot-air balloons at sunset",
+      "src": "./assets/gallery/dit/58.png",
+      "preview": "./assets/gallery/dit/58-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "59",
+      "sourceId": "fig10-59",
+      "order": 59,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Close-up of a monkey",
+      "src": "./assets/gallery/dit/59.png",
+      "preview": "./assets/gallery/dit/59-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "60",
+      "sourceId": "fig10-60",
+      "order": 60,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Pale aquatic animal among green plants",
+      "src": "./assets/gallery/dit/60.png",
+      "preview": "./assets/gallery/dit/60-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "61",
+      "sourceId": "fig10-61",
+      "order": 61,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Rooster with a red comb",
+      "src": "./assets/gallery/dit/61.png",
+      "preview": "./assets/gallery/dit/61-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "62",
+      "sourceId": "fig10-62",
+      "order": 62,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Ornate gold chair",
+      "src": "./assets/gallery/dit/62.png",
+      "preview": "./assets/gallery/dit/62-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "63",
+      "sourceId": "fig10-63",
+      "order": 63,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Orange goldfish",
+      "src": "./assets/gallery/dit/63.png",
+      "preview": "./assets/gallery/dit/63-preview.webp",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "64",
+      "sourceId": "fig10-64",
+      "order": 64,
+      "protocolId": "dit-xl-2",
+      "method": "TinyLoop",
+      "alt": "Yellow flowering field under clouds",
+      "src": "./assets/gallery/dit/64.png",
+      "preview": "./assets/gallery/dit/64-preview.webp",
+      "width": 256,
+      "height": 256
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+.method-tabs {
+  margin-top:28px;
+}
+
+.method-panel {
+  display:grid;
+  grid-template-columns:1.23fr 1fr;
+  gap:clamp(28px,5vw,70px);
+  align-items:center;
+  margin:28px 0;
+}
+
+.method-panel figure {
+  background:var(--wash);
+  margin:0;
+  padding:16px;
+  border:1px solid var(--line);
+  border-radius:8px;
+}
+
+.method-panel h3 {
+  font:600 .83rem var(--sans);
+  color:var(--blue);
+  margin:0 0 10px;
+}
+
+.method-panel h4 {
+  font:normal clamp(24px,2.4vw,36px)/1.12 var(--serif);
+  margin:0;
+}
+
+.method-panel p {
+  line-height:1.6;
+}
+
+.method-diagram {
+  width:100%;
+  height:auto;
+  display:block;
+}
+
+.diagram-block rect {
+  fill:#c5e0ee;
+  stroke:#46748e;
+  stroke-width:1.5;
+}
+
+.diagram-block.original rect {
+  fill:white;
+  stroke:#718998;
+}
+
+.diagram-block.repeated rect {
+  fill:#25668f;
+}
+
+.diagram-block text {
+  text-anchor:middle;
+  fill:#1c3d52;
+  font:22px Georgia,serif;
+}
+
+.diagram-block.repeated text {
+  fill:white;
+}
+
+.diagram-note {
+  font:14px system-ui,sans-serif;
+  fill:#294d65;
+}
+
+.skipped {
+  opacity:.24;
+}
+
+.skipped .diagram-block rect {
+  stroke-dasharray:5 3;
+  fill:#e8edf2;
+}
+
+.skipped .diagram-block text {
+  fill:#314b5a;
+}
+
+.method-prevnext {
+  display:flex;
+  gap:8px;
+  justify-content:flex-end;
+  margin:10px 0 20px;
+}
+
+.equation {
+  font-family:var(--serif);
+  font-size:1.2rem;
+}
+
+.gate-control {
+  margin:12px 0;
+}
+
+.method-panel figcaption {
+  font: .82rem var(--sans);
+  color:var(--muted);
+}
+
+@media(max-width:760px) {
+  .method-panel {
+    grid-template-columns:1fr;
+    gap:18px;
+  }
+  .method-panel figure {
+    padding:8px;
+  }
+}
+
+.method-diagram .muted-path {
+  opacity: .24;
+}
+
+.equation {
+  overflow-x: auto;
+  padding-block: .45em;
+}
+
+.equation math {
+  font-size: 1.12em;
+}
+
+.method-panel [role="status"]:empty {
+  display: none;
+}

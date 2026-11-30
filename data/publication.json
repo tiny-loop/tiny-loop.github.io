@@ -1,0 +1,60 @@
+{
+  "title": "TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs",
+  "authors": [
+    {
+      "name": "Bochong Zhang",
+      "affiliation": 1
+    },
+    {
+      "name": "Peng-Tao Jiang",
+      "affiliation": 2
+    },
+    {
+      "name": "Chengcheng Liu",
+      "affiliation": 2
+    },
+    {
+      "name": "Bo Li",
+      "affiliation": 2
+    },
+    {
+      "name": "Bin Li",
+      "affiliation": 1
+    },
+    {
+      "name": "Xuhui Fan",
+      "affiliation": 3
+    },
+    {
+      "name": "Chi-Man Pun",
+      "affiliation": 4
+    },
+    {
+      "name": "Xiaodong Cun",
+      "affiliation": 5
+    }
+  ],
+  "affiliations": [
+    "Fudan University",
+    "Vivo",
+    "Macquarie University",
+    "University of Macau",
+    "Great Bay University"
+  ],
+  "resources": [
+    {
+      "id": "paper",
+      "label": "Paper",
+      "availability": "local-review",
+      "url": null,
+      "audience": "local"
+    },
+    {
+      "id": "code",
+      "label": "Code — Coming Soon",
+      "availability": "pending",
+      "url": null,
+      "audience": "public"
+    }
+  ]
+}

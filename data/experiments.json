@@ -1,0 +1,4517 @@
+{
+  "models": [
+    "DiT-XL/2",
+    "JiT-L/16",
+    "JiT-H/16",
+    "Qwen-Image"
+  ],
+  "protocols": {
+    "DiT-XL/2": "ImageNet-256 · 50K samples · DDPM, 250 steps · CFG 1.5",
+    "JiT-L/16": "ImageNet-256 · 50K samples · Heun, 50 steps · CFG 2.4",
+    "JiT-H/16": "ImageNet-256 · 50K samples · Heun, 50 steps · CFG 2.2",
+    "Qwen-Image": "Text-to-image · 1328 × 1328 evaluation · Euler, 40 steps · CFG 4.0"
+  },
+  "records": [
+    {
+      "model": "DiT-XL/2",
+      "method": "Dense",
+      "ratio": "Dense",
+      "unique": 28,
+      "executions": 28,
+      "params": "675M",
+      "baseParams": "675M",
+      "metrics": {
+        "FID-50K ↓": "2.27",
+        "IS ↑": "278.24",
+        "Precision ↑": "0.83",
+        "Recall ↑": "0.57"
+      },
+      "recovery": null,
+      "source": "Table 1",
+      "outcome": "measured",
+      "id": "dit-xl-2-dense-dense",
+      "protocolId": "dit-xl-2",
+      "configurationId": "dit-xl-2-dense-dense",
+      "sourceRow": 1
+    },
+    {
+      "model": "DiT-XL/2",
+      "method": "TinyFusion",
+      "ratio": "1:2",
+      "unique": 14,
+      "executions": 14,
+      "params": "340M",
+      "baseParams": "675M",
+      "metrics": {
+        "FID-50K ↓": "3.73",
+        "IS ↑": "207.27",
+        "Precision ↑": "0.81",
+        "Recall ↑": "0.54"
+      },
+      "recovery": "20 epochs",
+      "source": "Table 1",
+      "outcome": "measured",
+      "id": "dit-xl-2-tinyfusion-1-2",
+      "protocolId": "dit-xl-2",
+      "configurationId": "dit-xl-2-tinyfusion-1-2",
+      "sourceRow": 2
+    },
+    {
+      "model": "DiT-XL/2",
+      "method": "TinyLoop",
+      "ratio": "1:2",
+      "unique": 14,
+      "executions": 29,
+      "params": "340M",
+      "baseParams": "675M",
+      "metrics": {
+        "FID-50K ↓": "2.76",
+        "IS ↑": "229.66",
+        "Precision ↑": "0.82",
+        "Recall ↑": "0.56"
+      },
+      "recovery": "20 epochs",
+      "source": "Table 1",
+      "outcome": "measured",
+      "id": "dit-xl-2-tinyloop-1-2",
+      "protocolId": "dit-xl-2",
+      "configurationId": "dit-xl-2-tinyloop-1-2",
+      "sourceRow": 3
+    },
+    {
+      "model": "JiT-L/16",
+      "method": "Dense",
+      "ratio": "Dense",
+      "unique": 24,
+      "executions": 24,
+      "params": "459M",
+      "baseParams": "459M",
+      "metrics": {
+        "FID-50K ↓": "2.36",
+        "IS ↑": "298.50",
+        "Precision ↑": "0.80",
+        "Recall ↑": "0.59"
+      },
+      "recovery": null,
+      "source": "Table 1",
+      "outcome": "measured",
+      "id": "jit-l-16-dense-dense",
+      "protocolId": "jit-l-16",
+      "configurationId": "jit-l-16-dense-dense",
+      "sourceRow": 4
+    },
+    {
+      "model": "JiT-L/16",
+      "method": "TinyFusion",
+      "ratio": "1:2",
+      "unique": 12,
+      "executions": 12,
+      "params": "232M",
+      "baseParams": "459M",
+      "metrics": {
+        "FID-50K ↓": "5.84",
+        "IS ↑": "189.87",
+        "Precision ↑": "0.73",
+        "Recall ↑": "0.56"
+      },
+      "recovery": "20 epochs",
+      "source": "Table 1",
+      "outcome": "measured",
+      "id": "jit-l-16-tinyfusion-1-2",
+      "protocolId": "jit-l-16",
+      "configurationId": "jit-l-16-tinyfusion-1-2",
+      "sourceRow": 5
+    },
+    {
+      "model": "JiT-L/16",
+      "method": "TinyLoop",
+      "ratio": "1:2",
+      "unique": 12,
+      "executions": 26,
+      "params": "232M",
+      "baseParams": "459M",
+      "metrics": {
+        "FID-50K ↓": "5.10",
+        "IS ↑": "203.14",
+        "Precision ↑": "0.74",
+        "Recall ↑": "0.57"
+      },
+      "recovery": "20 epochs",
+      "source": "Table 1",
+      "outcome": "measured",
+      "id": "jit-l-16-tinyloop-1-2",
+      "protocolId": "jit-l-16",
+      "configurationId": "jit-l-16-tinyloop-1-2",
+      "sourceRow": 6
+    },
+    {
+      "model": "JiT-H/16",
+      "method": "Dense",
+      "ratio": "Dense",
+      "unique": 32,
+      "executions": 32,
+      "params": "953M",
+      "baseParams": "953M",
+      "metrics": {
+        "FID-50K ↓": "1.86",
+        "IS ↑": "303.40",
+        "Precision ↑": "0.78",
+        "Recall ↑": "0.62"
+      },
+      "recovery": null,
+      "source": "Table 1",
+      "outcome": "measured",
+      "id": "jit-h-16-dense-dense",
+      "protocolId": "jit-h-16",
+      "configurationId": "jit-h-16-dense-dense",
+      "sourceRow": 7
+    },
+    {
+      "model": "JiT-H/16",
+      "method": "TinyFusion",
+      "ratio": "1:2",
+      "unique": 16,
+      "executions": 16,
+      "params": "481M",
+      "baseParams": "953M",
+      "metrics": {
+        "FID-50K ↓": "3.65",
+        "IS ↑": "227.59",
+        "Precision ↑": "0.73",
+        "Recall ↑": "0.61"
+      },
+      "recovery": "20 epochs",
+      "source": "Table 1",
+      "outcome": "measured",
+      "id": "jit-h-16-tinyfusion-1-2",
+      "protocolId": "jit-h-16",
+      "configurationId": "jit-h-16-tinyfusion-1-2",
+      "sourceRow": 8
+    },
+    {
+      "model": "JiT-H/16",
+      "method": "TinyLoop",
+      "ratio": "1:2",
+      "unique": 16,
+      "executions": 33,
+      "params": "481M",
+      "baseParams": "953M",
+      "metrics": {
+        "FID-50K ↓": "3.01",
+        "IS ↑": "242.00",
+        "Precision ↑": "0.74",
+        "Recall ↑": "0.64"
+      },
+      "recovery": "20 epochs",
+      "source": "Table 1",
+      "outcome": "measured",
+      "id": "jit-h-16-tinyloop-1-2",
+      "protocolId": "jit-h-16",
+      "configurationId": "jit-h-16-tinyloop-1-2",
+      "sourceRow": 9
+    },
+    {
+      "model": "Qwen-Image",
+      "method": "Dense",
+      "ratio": "Dense",
+      "unique": 60,
+      "executions": 60,
+      "params": "20B",
+      "baseParams": "20B",
+      "metrics": {
+        "DPG ↑": "88.9",
+        "GenEval ↑": "0.870",
+        "OneIG EN ↑": "0.539",
+        "OneIG ZH ↑": "0.548",
+        "B-VQA ↑": "0.709",
+        "UniDet ↑": "0.532",
+        "S-CoT ↑": "82.47"
+      },
+      "recovery": null,
+      "source": "Table 2",
+      "outcome": "measured",
+      "id": "qwen-image-dense-dense",
+      "protocolId": "qwen-image",
+      "configurationId": "qwen-image-dense-dense",
+      "sourceRow": 1
+    },
+    {
+      "model": "Qwen-Image",
+      "method": "TinyFusion",
+      "ratio": "1:2",
+      "unique": 30,
+      "executions": 30,
+      "params": "10B",
+      "baseParams": "20B",
+      "metrics": {
+        "DPG ↑": "84.3",
+        "GenEval ↑": "0.663",
+        "OneIG EN ↑": "0.330",
+        "OneIG ZH ↑": "0.369",
+        "B-VQA ↑": "0.643",
+        "UniDet ↑": "0.444",
+        "S-CoT ↑": "77.92"
+      },
+      "recovery": "10,000 updates",
+      "source": "Table 2",
+      "outcome": "measured",
+      "id": "qwen-image-tinyfusion-1-2",
+      "protocolId": "qwen-image",
+      "configurationId": "qwen-image-tinyfusion-1-2",
+      "sourceRow": 2
+    },
+    {
+      "model": "Qwen-Image",
+      "method": "TinyLoop",
+      "ratio": "1:2",
+      "unique": 30,
+      "executions": 59,
+      "params": "10B",
+      "baseParams": "20B",
+      "metrics": {
+        "DPG ↑": "86.3",
+        "GenEval ↑": "0.739",
+        "OneIG EN ↑": "0.366",
+        "OneIG ZH ↑": "0.385",
+        "B-VQA ↑": "0.680",
+        "UniDet ↑": "0.474",
+        "S-CoT ↑": "78.77"
+      },
+      "recovery": "10,000 updates",
+      "source": "Table 2",
+      "outcome": "measured",
+      "id": "qwen-image-tinyloop-1-2",
+      "protocolId": "qwen-image",
+      "configurationId": "qwen-image-tinyloop-1-2",
+      "sourceRow": 3
+    },
+    {
+      "model": "DiT-XL/2",
+      "method": "TinyFusion",
+      "ratio": "1:3",
+      "unique": 10,
+      "executions": 10,
+      "params": "244M",
+      "baseParams": "675M",
+      "metrics": {
+        "FID-50K ↓": "10.08",
+        "IS ↑": "121.36",
+        "Precision ↑": "0.72",
+        "Recall ↑": "0.53"
+      },
+      "recovery": null,
+      "source": "Table 8",
+      "outcome": "measured",
+      "id": "dit-xl-2-tinyfusion-1-3",
+      "protocolId": "dit-xl-2",
+      "configurationId": "dit-xl-2-tinyfusion-1-3",
+      "sourceRow": 1
+    },
+    {
+      "model": "DiT-XL/2",
+      "method": "TinyLoop",
+      "ratio": "1:3",
+      "unique": 10,
+      "executions": 25,
+      "params": "244M",
+      "baseParams": "675M",
+      "metrics": {
+        "FID-50K ↓": "5.05",
+        "IS ↑": "168.60",
+        "Precision ↑": "0.80",
+        "Recall ↑": "0.53"
+      },
+      "recovery": null,
+      "source": "Table 8",
+      "outcome": "measured",
+      "id": "dit-xl-2-tinyloop-1-3",
+      "protocolId": "dit-xl-2",
+      "configurationId": "dit-xl-2-tinyloop-1-3",
+      "sourceRow": 2
+    },
+    {
+      "model": "DiT-XL/2",
+      "method": "TinyFusion",
+      "ratio": "1:4",
+      "unique": 7,
+      "executions": 7,
+      "params": "173M",
+      "baseParams": "675M",
+      "metrics": {
+        "FID-50K ↓": "19.25",
+        "IS ↑": "82.21",
+        "Precision ↑": "0.63",
+        "Recall ↑": "0.55"
+      },
+      "recovery": null,
+      "source": "Table 5",
+      "outcome": "measured",
+      "id": "dit-xl-2-tinyfusion-1-4",
+      "protocolId": "dit-xl-2",
+      "configurationId": "dit-xl-2-tinyfusion-1-4",
+      "sourceRow": 1
+    },
+    {
+      "model": "DiT-XL/2",
+      "method": "TinyLoop",
+      "ratio": "1:4",
+      "unique": 7,
+      "executions": 19,
+      "params": "173M",
+      "baseParams": "675M",
+      "metrics": {
+        "FID-50K ↓": "7.96",
+        "IS ↑": "132.48",
+        "Precision ↑": "0.76",
+        "Recall ↑": "0.53"
+      },
+      "recovery": null,
+      "source": "Table 5",
+      "outcome": "measured",
+      "id": "dit-xl-2-tinyloop-1-4",
+      "protocolId": "dit-xl-2",
+      "configurationId": "dit-xl-2-tinyloop-1-4",
+      "sourceRow": 2
+    }
+  ],
+  "ids": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    13,
+    14,
+    16,
+    18,
+    20,
+    23,
+    24,
+    26
+  ],
+  "strategies": [
+    {
+      "label": "Random",
+      "counts": [
+        1,
+        3,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        5,
+        4,
+        2,
+        1,
+        2,
+        2
+      ],
+      "executions": 29,
+      "metrics": {
+        "FID-50K ↓": "3.40",
+        "IS ↑": "210.27",
+        "Precision ↑": "0.84",
+        "Recall ↑": "0.52"
+      },
+      "outcome": "measured",
+      "id": "table-9-row-1",
+      "source": "Table 9",
+      "sourceRow": 1,
+      "protocolId": "dit-xl-2"
+    },
+    {
+      "label": "First five ×4",
+      "counts": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "executions": 29,
+      "metrics": {},
+      "outcome": "diverged",
+      "id": "table-9-row-2",
+      "source": "Table 9",
+      "sourceRow": 2,
+      "protocolId": "dit-xl-2"
+    },
+    {
+      "label": "Middle five ×4",
+      "counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "executions": 29,
+      "metrics": {
+        "FID-50K ↓": "3.45",
+        "IS ↑": "212.63",
+        "Precision ↑": "0.84",
+        "Recall ↑": "0.51"
+      },
+      "outcome": "measured",
+      "id": "table-9-row-3",
+      "source": "Table 9",
+      "sourceRow": 3,
+      "protocolId": "dit-xl-2"
+    },
+    {
+      "label": "Last five ×4",
+      "counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "executions": 29,
+      "metrics": {
+        "FID-50K ↓": "4.00",
+        "IS ↑": "192.44",
+        "Precision ↑": "0.82",
+        "Recall ↑": "0.51"
+      },
+      "outcome": "measured",
+      "id": "table-9-row-4",
+      "source": "Table 9",
+      "sourceRow": 4,
+      "protocolId": "dit-xl-2"
+    },
+    {
+      "label": "Uniform ×2",
+      "counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "executions": 28,
+      "metrics": {
+        "FID-50K ↓": "3.33",
+        "IS ↑": "211.94",
+        "Precision ↑": "0.83",
+        "Recall ↑": "0.53"
+      },
+      "outcome": "measured",
+      "id": "table-9-row-5",
+      "source": "Table 9",
+      "sourceRow": 5,
+      "protocolId": "dit-xl-2"
+    },
+    {
+      "label": "Learned",
+      "counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "executions": 29,
+      "metrics": {
+        "FID-50K ↓": "2.76",
+        "IS ↑": "229.66",
+        "Precision ↑": "0.82",
+        "Recall ↑": "0.56"
+      },
+      "outcome": "measured",
+      "id": "table-9-row-6",
+      "source": "Table 9",
+      "sourceRow": 6,
+      "protocolId": "dit-xl-2"
+    }
+  ],
+  "budget": [
+    {
+      "sweep": "Target mean",
+      "target": "1.0",
+      "penalty": "10",
+      "counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "executions": 14,
+      "id": "table-10-row-1",
+      "source": "Table 10",
+      "sourceRow": 1,
+      "protocolId": "dit-xl-2",
+      "outcome": "quality-unreported"
+    },
+    {
+      "sweep": "Target mean",
+      "target": "1.5",
+      "penalty": "10",
+      "counts": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "executions": 17,
+      "id": "table-10-row-2",
+      "source": "Table 10",
+      "sourceRow": 2,
+      "protocolId": "dit-xl-2",
+      "outcome": "quality-unreported"
+    },
+    {
+      "sweep": "Target mean",
+      "target": "2.0",
+      "penalty": "10",
+      "counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "executions": 29,
+      "id": "table-10-row-3",
+      "source": "Table 10",
+      "sourceRow": 3,
+      "protocolId": "dit-xl-2",
+      "outcome": "quality-unreported"
+    },
+    {
+      "sweep": "Target mean",
+      "target": "2.5",
+      "penalty": "10",
+      "counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        3
+      ],
+      "executions": 30,
+      "id": "table-10-row-4",
+      "source": "Table 10",
+      "sourceRow": 4,
+      "protocolId": "dit-xl-2",
+      "outcome": "quality-unreported"
+    },
+    {
+      "sweep": "Target mean",
+      "target": "3.0",
+      "penalty": "10",
+      "counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        3
+      ],
+      "executions": 30,
+      "id": "table-10-row-5",
+      "source": "Table 10",
+      "sourceRow": 5,
+      "protocolId": "dit-xl-2",
+      "outcome": "quality-unreported"
+    },
+    {
+      "sweep": "Penalty weight",
+      "target": "2.0",
+      "penalty": "0",
+      "counts": [
+        3,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "executions": 35,
+      "id": "table-10-row-6",
+      "source": "Table 10",
+      "sourceRow": 6,
+      "protocolId": "dit-xl-2",
+      "outcome": "quality-unreported"
+    },
+    {
+      "sweep": "Penalty weight",
+      "target": "2.0",
+      "penalty": "0.1",
+      "counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        3
+      ],
+      "executions": 30,
+      "id": "table-10-row-7",
+      "source": "Table 10",
+      "sourceRow": 7,
+      "protocolId": "dit-xl-2",
+      "outcome": "quality-unreported"
+    },
+    {
+      "sweep": "Penalty weight",
+      "target": "2.0",
+      "penalty": "1",
+      "counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "executions": 29,
+      "id": "table-10-row-8",
+      "source": "Table 10",
+      "sourceRow": 8,
+      "protocolId": "dit-xl-2",
+      "outcome": "quality-unreported"
+    },
+    {
+      "sweep": "Penalty weight",
+      "target": "2.0",
+      "penalty": "10",
+      "counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "executions": 29,
+      "id": "table-10-row-9",
+      "source": "Table 10",
+      "sourceRow": 9,
+      "protocolId": "dit-xl-2",
+      "outcome": "quality-unreported"
+    },
+    {
+      "sweep": "Penalty weight",
+      "target": "2.0",
+      "penalty": "100",
+      "counts": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "executions": 26,
+      "id": "table-10-row-10",
+      "source": "Table 10",
+      "sourceRow": 10,
+      "protocolId": "dit-xl-2",
+      "outcome": "quality-unreported"
+    }
+  ],
+  "studies": {
+    "Search and conditioning": [
+      {
+        "label": "Middle-five allocation",
+        "metrics": {
+          "FID-50K ↓": "3.45",
+          "IS ↑": "212.63",
+          "Precision ↑": "0.84",
+          "Recall ↑": "0.51"
+        },
+        "outcome": "measured",
+        "id": "table-3-row-1",
+        "source": "Table 3",
+        "sourceRow": 1,
+        "protocolId": "dit-xl-2"
+      },
+      {
+        "label": "Without loop conditioning",
+        "metrics": {
+          "FID-50K ↓": "3.33",
+          "IS ↑": "219.56",
+          "Precision ↑": "0.82",
+          "Recall ↑": "0.53"
+        },
+        "outcome": "measured",
+        "id": "table-3-row-2",
+        "source": "Table 3",
+        "sourceRow": 2,
+        "protocolId": "dit-xl-2"
+      },
+      {
+        "label": "Joint pruning and loop search",
+        "metrics": {
+          "FID-50K ↓": "3.30",
+          "IS ↑": "206.20",
+          "Precision ↑": "0.81",
+          "Recall ↑": "0.54"
+        },
+        "outcome": "measured",
+        "id": "table-3-row-3",
+        "source": "Table 3",
+        "sourceRow": 3,
+        "protocolId": "dit-xl-2"
+      },
+      {
+        "label": "Full TinyLoop",
+        "metrics": {
+          "FID-50K ↓": "2.76",
+          "IS ↑": "229.66",
+          "Precision ↑": "0.82",
+          "Recall ↑": "0.56"
+        },
+        "outcome": "measured",
+        "id": "table-3-row-4",
+        "source": "Table 3",
+        "sourceRow": 4,
+        "protocolId": "dit-xl-2"
+      }
+    ],
+    "Recovery losses": [
+      {
+        "label": "Generation only",
+        "metrics": {},
+        "outcome": "diverged",
+        "id": "table-4-row-1",
+        "source": "Table 4",
+        "sourceRow": 1,
+        "protocolId": "dit-xl-2"
+      },
+      {
+        "label": "Generation + output",
+        "metrics": {},
+        "outcome": "diverged",
+        "id": "table-4-row-2",
+        "source": "Table 4",
+        "sourceRow": 2,
+        "protocolId": "dit-xl-2"
+      },
+      {
+        "label": "Output + group-end features",
+        "metrics": {},
+        "outcome": "diverged",
+        "id": "table-4-row-3",
+        "source": "Table 4",
+        "sourceRow": 3,
+        "protocolId": "dit-xl-2"
+      },
+      {
+        "label": "Generation + group-end features",
+        "metrics": {
+          "FID-50K ↓": "3.15",
+          "IS ↑": "218.88",
+          "Precision ↑": "0.82",
+          "Recall ↑": "0.53"
+        },
+        "outcome": "measured",
+        "id": "table-4-row-4",
+        "source": "Table 4",
+        "sourceRow": 4,
+        "protocolId": "dit-xl-2"
+      },
+      {
+        "label": "Generation + output + block-index features",
+        "metrics": {
+          "FID-50K ↓": "3.19",
+          "IS ↑": "219.55",
+          "Precision ↑": "0.83",
+          "Recall ↑": "0.52"
+        },
+        "outcome": "measured",
+        "id": "table-4-row-5",
+        "source": "Table 4",
+        "sourceRow": 5,
+        "protocolId": "dit-xl-2"
+      },
+      {
+        "label": "Generation + output + group-end features",
+        "metrics": {
+          "FID-50K ↓": "2.76",
+          "IS ↑": "229.66",
+          "Precision ↑": "0.82",
+          "Recall ↑": "0.56"
+        },
+        "outcome": "measured",
+        "id": "table-4-row-6",
+        "source": "Table 4",
+        "sourceRow": 6,
+        "protocolId": "dit-xl-2"
+      }
+    ]
+  },
+  "protocolDetails": {
+    "dit-xl-2": {
+      "id": "dit-xl-2",
+      "model": "DiT-XL/2",
+      "task": "Class-conditional generation",
+      "dataset": "ImageNet",
+      "evaluationSize": 256,
+      "sampler": "DDPM",
+      "steps": 250,
+      "cfg": 1.5,
+      "sampleCount": 50000,
+      "source": "Supplement A and Table 1",
+      "label": "ImageNet-256 · 50K samples · DDPM, 250 steps · CFG 1.5"
+    },
+    "jit-l-16": {
+      "id": "jit-l-16",
+      "model": "JiT-L/16",
+      "task": "Class-conditional generation",
+      "dataset": "ImageNet",
+      "evaluationSize": 256,
+      "sampler": "Heun",
+      "steps": 50,
+      "cfg": 2.4,
+      "sampleCount": 50000,
+      "source": "Supplement A and Table 1",
+      "label": "ImageNet-256 · 50K samples · Heun, 50 steps · CFG 2.4"
+    },
+    "jit-h-16": {
+      "id": "jit-h-16",
+      "model": "JiT-H/16",
+      "task": "Class-conditional generation",
+      "dataset": "ImageNet",
+      "evaluationSize": 256,
+      "sampler": "Heun",
+      "steps": 50,
+      "cfg": 2.2,
+      "sampleCount": 50000,
+      "source": "Supplement A and Table 1",
+      "label": "ImageNet-256 · 50K samples · Heun, 50 steps · CFG 2.2"
+    },
+    "qwen-image": {
+      "id": "qwen-image",
+      "model": "Qwen-Image",
+      "task": "Text-to-image",
+      "dataset": "Multiple text-to-image benchmarks",
+      "evaluationSize": 1328,
+      "sampler": "Euler",
+      "steps": 40,
+      "cfg": 4.0,
+      "sampleCount": null,
+      "source": "Supplement A and Table 2",
+      "label": "Text-to-image · 1328 × 1328 evaluation · Euler, 40 steps · CFG 4.0"
+    }
+  },
+  "architectures": {
+    "dit-xl-2-dense-dense": {
+      "model": "DiT-XL/2",
+      "originalDepth": 28,
+      "indexBase": 0,
+      "coverage": "complete",
+      "full_execution_map": [
+        {
+          "original_id": 0,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 1,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 2,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 3,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 4,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 5,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 6,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 7,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 8,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 9,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 10,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 11,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 12,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 13,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 14,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 15,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 16,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 17,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 18,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 19,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 20,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 21,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 22,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 23,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 24,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 25,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 26,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 27,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        }
+      ],
+      "unique": 28,
+      "executions": 28,
+      "targetMean": null,
+      "budgetCoefficient": null,
+      "source": "Table 1"
+    },
+    "dit-xl-2-tinyfusion-1-2": {
+      "model": "DiT-XL/2",
+      "originalDepth": 28,
+      "indexBase": 0,
+      "coverage": "complete",
+      "full_execution_map": [
+        {
+          "original_id": 0,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 1,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 2,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 3,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 4,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 5,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 6,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 7,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 8,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 9,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 10,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 11,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 12,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 13,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 14,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 15,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 16,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 17,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 18,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 10
+        },
+        {
+          "original_id": 19,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 10
+        },
+        {
+          "original_id": 20,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 11
+        },
+        {
+          "original_id": 21,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 11
+        },
+        {
+          "original_id": 22,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 12
+        },
+        {
+          "original_id": 23,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 12
+        },
+        {
+          "original_id": 24,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 13
+        },
+        {
+          "original_id": 25,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 13
+        },
+        {
+          "original_id": 26,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 14
+        },
+        {
+          "original_id": 27,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 14
+        }
+      ],
+      "unique": 14,
+      "executions": 14,
+      "targetMean": null,
+      "budgetCoefficient": null,
+      "source": "Table 1 · Shared retention mask confirmed by the project owner"
+    },
+    "dit-xl-2-tinyloop-1-2": {
+      "model": "DiT-XL/2",
+      "originalDepth": 28,
+      "indexBase": 0,
+      "coverage": "complete",
+      "full_execution_map": [
+        {
+          "original_id": 0,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 1,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 2,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 3,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 4,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 5,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 6,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 7,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 8,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 9,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 10,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 11,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 12,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 13,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 14,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 15,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 16,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 17,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 18,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 10
+        },
+        {
+          "original_id": 19,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 10
+        },
+        {
+          "original_id": 20,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 11
+        },
+        {
+          "original_id": 21,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 11
+        },
+        {
+          "original_id": 22,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 12
+        },
+        {
+          "original_id": 23,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 12
+        },
+        {
+          "original_id": 24,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 13
+        },
+        {
+          "original_id": 25,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 13
+        },
+        {
+          "original_id": 26,
+          "retained": true,
+          "executions": 3,
+          "pruning_group": 14
+        },
+        {
+          "original_id": 27,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 14
+        }
+      ],
+      "unique": 14,
+      "executions": 29,
+      "targetMean": 2,
+      "budgetCoefficient": 10,
+      "source": "Table 1 and Table 9"
+    },
+    "jit-l-16-dense-dense": {
+      "model": "JiT-L/16",
+      "originalDepth": 24,
+      "indexBase": 0,
+      "coverage": "complete",
+      "full_execution_map": [
+        {
+          "original_id": 0,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 1,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 2,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 3,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 4,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 5,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 6,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 7,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 8,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 9,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 10,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 11,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 12,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 13,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 14,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 15,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 16,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 17,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 18,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 19,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 20,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 21,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 22,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 23,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        }
+      ],
+      "unique": 24,
+      "executions": 24,
+      "targetMean": null,
+      "budgetCoefficient": null,
+      "source": "Table 1"
+    },
+    "jit-l-16-tinyfusion-1-2": {
+      "model": "JiT-L/16",
+      "originalDepth": 24,
+      "indexBase": 0,
+      "coverage": "complete",
+      "full_execution_map": [
+        {
+          "original_id": 0,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 1,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 2,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 3,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 4,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 5,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 6,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 7,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 8,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 9,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 10,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 11,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 12,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 13,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 14,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 15,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 16,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 17,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 18,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 10
+        },
+        {
+          "original_id": 19,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 10
+        },
+        {
+          "original_id": 20,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 11
+        },
+        {
+          "original_id": 21,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 11
+        },
+        {
+          "original_id": 22,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 12
+        },
+        {
+          "original_id": 23,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 12
+        }
+      ],
+      "unique": 12,
+      "executions": 12,
+      "targetMean": null,
+      "budgetCoefficient": null,
+      "source": "Table 1 · Project-supplied architecture record",
+      "exactParameters": 232445168
+    },
+    "jit-l-16-tinyloop-1-2": {
+      "model": "JiT-L/16",
+      "originalDepth": 24,
+      "indexBase": 0,
+      "coverage": "complete",
+      "full_execution_map": [
+        {
+          "original_id": 0,
+          "retained": true,
+          "executions": 3,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 1,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 2,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 3,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 4,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 5,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 6,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 7,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 8,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 9,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 10,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 11,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 12,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 13,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 14,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 15,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 16,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 17,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 18,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 10
+        },
+        {
+          "original_id": 19,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 10
+        },
+        {
+          "original_id": 20,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 11
+        },
+        {
+          "original_id": 21,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 11
+        },
+        {
+          "original_id": 22,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 12
+        },
+        {
+          "original_id": 23,
+          "retained": true,
+          "executions": 3,
+          "pruning_group": 12
+        }
+      ],
+      "unique": 12,
+      "executions": 26,
+      "targetMean": 2,
+      "budgetCoefficient": 10,
+      "source": "Table 1 · Project-supplied architecture record",
+      "exactParameters": 232459504
+    },
+    "jit-h-16-dense-dense": {
+      "model": "JiT-H/16",
+      "originalDepth": 32,
+      "indexBase": 0,
+      "coverage": "complete",
+      "full_execution_map": [
+        {
+          "original_id": 0,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 1,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 2,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 3,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 4,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 5,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 6,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 7,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 8,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 9,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 10,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 11,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 12,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 13,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 14,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 15,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 16,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 17,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 18,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 19,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 20,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 21,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 22,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 23,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 24,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 25,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 26,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 27,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 28,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 29,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 30,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 31,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        }
+      ],
+      "unique": 32,
+      "executions": 32,
+      "targetMean": null,
+      "budgetCoefficient": null,
+      "source": "Table 1"
+    },
+    "jit-h-16-tinyfusion-1-2": {
+      "model": "JiT-H/16",
+      "originalDepth": 32,
+      "indexBase": 0,
+      "coverage": "complete",
+      "full_execution_map": [
+        {
+          "original_id": 0,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 1,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 2,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 3,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 4,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 5,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 6,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 7,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 8,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 9,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 10,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 11,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 12,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 13,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 14,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 15,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 16,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 17,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 18,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 10
+        },
+        {
+          "original_id": 19,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 10
+        },
+        {
+          "original_id": 20,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 11
+        },
+        {
+          "original_id": 21,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 11
+        },
+        {
+          "original_id": 22,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 12
+        },
+        {
+          "original_id": 23,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 12
+        },
+        {
+          "original_id": 24,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 13
+        },
+        {
+          "original_id": 25,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 13
+        },
+        {
+          "original_id": 26,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 14
+        },
+        {
+          "original_id": 27,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 14
+        },
+        {
+          "original_id": 28,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 15
+        },
+        {
+          "original_id": 29,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 15
+        },
+        {
+          "original_id": 30,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 16
+        },
+        {
+          "original_id": 31,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 16
+        }
+      ],
+      "unique": 16,
+      "executions": 16,
+      "targetMean": null,
+      "budgetCoefficient": null,
+      "source": "Table 1 · Project-supplied architecture record",
+      "exactParameters": 480625312
+    },
+    "jit-h-16-tinyloop-1-2": {
+      "model": "JiT-H/16",
+      "originalDepth": 32,
+      "indexBase": 0,
+      "coverage": "complete",
+      "full_execution_map": [
+        {
+          "original_id": 0,
+          "retained": true,
+          "executions": 3,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 1,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 2,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 3,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 4,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 5,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 6,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 7,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 8,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 9,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 10,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 11,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 12,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 13,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 14,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 15,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 16,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 17,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 18,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 10
+        },
+        {
+          "original_id": 19,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 10
+        },
+        {
+          "original_id": 20,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 11
+        },
+        {
+          "original_id": 21,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 11
+        },
+        {
+          "original_id": 22,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 12
+        },
+        {
+          "original_id": 23,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 12
+        },
+        {
+          "original_id": 24,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 13
+        },
+        {
+          "original_id": 25,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 13
+        },
+        {
+          "original_id": 26,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 14
+        },
+        {
+          "original_id": 27,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 14
+        },
+        {
+          "original_id": 28,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 15
+        },
+        {
+          "original_id": 29,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 15
+        },
+        {
+          "original_id": 30,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 16
+        },
+        {
+          "original_id": 31,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 16
+        }
+      ],
+      "unique": 16,
+      "executions": 33,
+      "targetMean": 2,
+      "budgetCoefficient": 20,
+      "source": "Table 1 · Project-supplied architecture record",
+      "exactParameters": 480647072
+    },
+    "qwen-image-dense-dense": {
+      "model": "Qwen-Image",
+      "originalDepth": 60,
+      "indexBase": 0,
+      "coverage": "complete",
+      "full_execution_map": [
+        {
+          "original_id": 0,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 1,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 2,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 3,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 4,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 5,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 6,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 7,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 8,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 9,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 10,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 11,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 12,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 13,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 14,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 15,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 16,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 17,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 18,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 19,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 20,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 21,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 22,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 23,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 24,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 25,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 26,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 27,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 28,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 29,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 30,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 31,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 32,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 33,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 34,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 35,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 36,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 37,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 38,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 39,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 40,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 41,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 42,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 43,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 44,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 45,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 46,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 47,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 48,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 49,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 50,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 51,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 52,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 53,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 54,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 55,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 56,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 57,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 58,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        },
+        {
+          "original_id": 59,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": null
+        }
+      ],
+      "unique": 60,
+      "executions": 60,
+      "targetMean": null,
+      "budgetCoefficient": null,
+      "source": "Table 2"
+    },
+    "qwen-image-tinyfusion-1-2": {
+      "model": "Qwen-Image",
+      "originalDepth": 60,
+      "indexBase": 0,
+      "coverage": "complete",
+      "full_execution_map": [
+        {
+          "original_id": 0,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 1,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 2,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 3,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 4,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 5,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 6,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 7,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 8,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 9,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 10,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 11,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 12,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 13,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 14,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 15,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 16,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 17,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 18,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 10
+        },
+        {
+          "original_id": 19,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 10
+        },
+        {
+          "original_id": 20,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 11
+        },
+        {
+          "original_id": 21,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 11
+        },
+        {
+          "original_id": 22,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 12
+        },
+        {
+          "original_id": 23,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 12
+        },
+        {
+          "original_id": 24,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 13
+        },
+        {
+          "original_id": 25,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 13
+        },
+        {
+          "original_id": 26,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 14
+        },
+        {
+          "original_id": 27,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 14
+        },
+        {
+          "original_id": 28,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 15
+        },
+        {
+          "original_id": 29,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 15
+        },
+        {
+          "original_id": 30,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 16
+        },
+        {
+          "original_id": 31,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 16
+        },
+        {
+          "original_id": 32,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 17
+        },
+        {
+          "original_id": 33,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 17
+        },
+        {
+          "original_id": 34,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 18
+        },
+        {
+          "original_id": 35,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 18
+        },
+        {
+          "original_id": 36,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 19
+        },
+        {
+          "original_id": 37,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 19
+        },
+        {
+          "original_id": 38,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 20
+        },
+        {
+          "original_id": 39,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 20
+        },
+        {
+          "original_id": 40,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 21
+        },
+        {
+          "original_id": 41,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 21
+        },
+        {
+          "original_id": 42,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 22
+        },
+        {
+          "original_id": 43,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 22
+        },
+        {
+          "original_id": 44,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 23
+        },
+        {
+          "original_id": 45,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 23
+        },
+        {
+          "original_id": 46,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 24
+        },
+        {
+          "original_id": 47,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 24
+        },
+        {
+          "original_id": 48,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 25
+        },
+        {
+          "original_id": 49,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 25
+        },
+        {
+          "original_id": 50,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 26
+        },
+        {
+          "original_id": 51,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 26
+        },
+        {
+          "original_id": 52,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 27
+        },
+        {
+          "original_id": 53,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 27
+        },
+        {
+          "original_id": 54,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 28
+        },
+        {
+          "original_id": 55,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 28
+        },
+        {
+          "original_id": 56,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 29
+        },
+        {
+          "original_id": 57,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 29
+        },
+        {
+          "original_id": 58,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 30
+        },
+        {
+          "original_id": 59,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 30
+        }
+      ],
+      "unique": 30,
+      "executions": 30,
+      "targetMean": null,
+      "budgetCoefficient": null,
+      "source": "Table 2 · Project-supplied architecture record",
+      "exactParameters": 10235462208
+    },
+    "qwen-image-tinyloop-1-2": {
+      "model": "Qwen-Image",
+      "originalDepth": 60,
+      "indexBase": 0,
+      "coverage": "complete",
+      "full_execution_map": [
+        {
+          "original_id": 0,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 1,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 2,
+          "retained": true,
+          "executions": 3,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 3,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 4,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 5,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 6,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 7,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 8,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 9,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 10,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 11,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 12,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 13,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 14,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 15,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 16,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 17,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 18,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 10
+        },
+        {
+          "original_id": 19,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 10
+        },
+        {
+          "original_id": 20,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 11
+        },
+        {
+          "original_id": 21,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 11
+        },
+        {
+          "original_id": 22,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 12
+        },
+        {
+          "original_id": 23,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 12
+        },
+        {
+          "original_id": 24,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 13
+        },
+        {
+          "original_id": 25,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 13
+        },
+        {
+          "original_id": 26,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 14
+        },
+        {
+          "original_id": 27,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 14
+        },
+        {
+          "original_id": 28,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 15
+        },
+        {
+          "original_id": 29,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 15
+        },
+        {
+          "original_id": 30,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 16
+        },
+        {
+          "original_id": 31,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 16
+        },
+        {
+          "original_id": 32,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 17
+        },
+        {
+          "original_id": 33,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 17
+        },
+        {
+          "original_id": 34,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 18
+        },
+        {
+          "original_id": 35,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 18
+        },
+        {
+          "original_id": 36,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 19
+        },
+        {
+          "original_id": 37,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 19
+        },
+        {
+          "original_id": 38,
+          "retained": true,
+          "executions": 3,
+          "pruning_group": 20
+        },
+        {
+          "original_id": 39,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 20
+        },
+        {
+          "original_id": 40,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 21
+        },
+        {
+          "original_id": 41,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 21
+        },
+        {
+          "original_id": 42,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 22
+        },
+        {
+          "original_id": 43,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 22
+        },
+        {
+          "original_id": 44,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 23
+        },
+        {
+          "original_id": 45,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 23
+        },
+        {
+          "original_id": 46,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 24
+        },
+        {
+          "original_id": 47,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 24
+        },
+        {
+          "original_id": 48,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 25
+        },
+        {
+          "original_id": 49,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 25
+        },
+        {
+          "original_id": 50,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 26
+        },
+        {
+          "original_id": 51,
+          "retained": true,
+          "executions": 3,
+          "pruning_group": 26
+        },
+        {
+          "original_id": 52,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 27
+        },
+        {
+          "original_id": 53,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 27
+        },
+        {
+          "original_id": 54,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 28
+        },
+        {
+          "original_id": 55,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 28
+        },
+        {
+          "original_id": 56,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 29
+        },
+        {
+          "original_id": 57,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 29
+        },
+        {
+          "original_id": 58,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 30
+        },
+        {
+          "original_id": 59,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 30
+        }
+      ],
+      "unique": 30,
+      "executions": 59,
+      "targetMean": 2,
+      "budgetCoefficient": 10,
+      "source": "Table 2 · Project-supplied architecture record",
+      "exactParameters": 10235462208
+    },
+    "dit-xl-2-tinyfusion-1-3": {
+      "model": "DiT-XL/2",
+      "originalDepth": 28,
+      "indexBase": 0,
+      "coverage": "complete",
+      "full_execution_map": [
+        {
+          "original_id": 0,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 1,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 2,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 3,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 4,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 5,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 6,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 7,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 8,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 9,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 10,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 11,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 12,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 13,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 14,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 15,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 16,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 17,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 18,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 19,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 20,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 21,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 22,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 23,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 24,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 25,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 26,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 27,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 10
+        }
+      ],
+      "unique": 10,
+      "executions": 10,
+      "targetMean": null,
+      "budgetCoefficient": null,
+      "source": "Table 8 · Project-supplied architecture record",
+      "exactParameters": 244836896
+    },
+    "dit-xl-2-tinyloop-1-3": {
+      "model": "DiT-XL/2",
+      "originalDepth": 28,
+      "indexBase": 0,
+      "coverage": "complete",
+      "full_execution_map": [
+        {
+          "original_id": 0,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 1,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 2,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 3,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 4,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 5,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 6,
+          "retained": true,
+          "executions": 3,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 7,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 8,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 9,
+          "retained": true,
+          "executions": 3,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 10,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 11,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 12,
+          "retained": true,
+          "executions": 3,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 13,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 14,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 15,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 16,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 17,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 18,
+          "retained": true,
+          "executions": 3,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 19,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 20,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 21,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 22,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 23,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 8
+        },
+        {
+          "original_id": 24,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 25,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 26,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 9
+        },
+        {
+          "original_id": 27,
+          "retained": true,
+          "executions": 3,
+          "pruning_group": 10
+        }
+      ],
+      "unique": 10,
+      "executions": 25,
+      "targetMean": null,
+      "budgetCoefficient": null,
+      "source": "Table 8 · Project-supplied architecture record",
+      "exactParameters": 244865696
+    },
+    "dit-xl-2-tinyfusion-1-4": {
+      "model": "DiT-XL/2",
+      "originalDepth": 28,
+      "indexBase": 0,
+      "coverage": "complete",
+      "full_execution_map": [
+        {
+          "original_id": 0,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 1,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 2,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 3,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 4,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 5,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 6,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 7,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 8,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 9,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 10,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 11,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 12,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 13,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 14,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 15,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 16,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 17,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 18,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 19,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 20,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 21,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 22,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 23,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 24,
+          "retained": true,
+          "executions": 1,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 25,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 26,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 27,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 7
+        }
+      ],
+      "unique": 7,
+      "executions": 7,
+      "targetMean": null,
+      "budgetCoefficient": null,
+      "source": "Table 5 · Project-supplied architecture record",
+      "exactParameters": 173121440
+    },
+    "dit-xl-2-tinyloop-1-4": {
+      "model": "DiT-XL/2",
+      "originalDepth": 28,
+      "indexBase": 0,
+      "coverage": "complete",
+      "full_execution_map": [
+        {
+          "original_id": 0,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 1,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 2,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 3,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 1
+        },
+        {
+          "original_id": 4,
+          "retained": true,
+          "executions": 2,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 5,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 6,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 7,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 2
+        },
+        {
+          "original_id": 8,
+          "retained": true,
+          "executions": 3,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 9,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 10,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 11,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 3
+        },
+        {
+          "original_id": 12,
+          "retained": true,
+          "executions": 3,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 13,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 14,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 15,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 4
+        },
+        {
+          "original_id": 16,
+          "retained": true,
+          "executions": 3,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 17,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 18,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 19,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 5
+        },
+        {
+          "original_id": 20,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 21,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 22,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 23,
+          "retained": true,
+          "executions": 3,
+          "pruning_group": 6
+        },
+        {
+          "original_id": 24,
+          "retained": true,
+          "executions": 3,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 25,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 26,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 7
+        },
+        {
+          "original_id": 27,
+          "retained": false,
+          "executions": 0,
+          "pruning_group": 7
+        }
+      ],
+      "unique": 7,
+      "executions": 19,
+      "targetMean": null,
+      "budgetCoefficient": null,
+      "source": "Table 5 · Project-supplied architecture record",
+      "exactParameters": 173143328
+    }
+  }
+}
