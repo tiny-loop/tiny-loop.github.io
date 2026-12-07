@@ -978,3 +978,10 @@ tbody th {
 .hero-model-stats strong {color:var(--ink);font-weight:650;font-variant-numeric:tabular-nums;}
 .hero-images [data-method="tinyloop"] .hero-model-stats strong {color:var(--blue);}
 @media(max-width:520px) {.hero-images .hero-model-stats {font-size:.62rem;gap:1px 6px;margin:3px 0 5px;}}
+
+.motivation-card {background:#f4f7fa;border-radius:14px;padding:22px;}
+.motivation-card h2 {font-size:clamp(28px,2.8vw,40px);margin:12px 0 16px;}
+.motivation-figure {margin:0;width:100%;}
+.motivation-figure img {display:block;width:100%;height:auto;}
+.motivation-card .figure-link {margin-top:12px;font-size:.86rem;}
+@media(max-width:520px) {.headline-evidence.motivation-card {display:flex;padding:16px;}.motivation-card h2 {font-size:29px;}.motivation-card .figure-link {margin-top:12px;}.hero-gallery {grid-row:auto;}.motivation-card {grid-row:auto;}}

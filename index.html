@@ -37,12 +37,11 @@
 <a class="project-action action-secondary" href="#resources"><span class="action-icon" aria-hidden="true">❞</span> Cite</a>
 </div>
 <div class="opening">
-<div class="headline-evidence">
-<div class="figure-label"><span class="line-key"></span>DiT-XL/2 <span class="dot">·</span> ImageNet-256</div>
-<h2>14 blocks, 29 executions</h2>
-<p>Reusing retained blocks brings FID-50K from 3.73 to <strong>2.76</strong> at 340M parameters, 49.6% fewer than the dense teacher.</p>
-<table class="hero-table" aria-label="DiT-XL/2 measured comparison"><caption class="mobile-table-title">DiT-XL/2 · Main comparison</caption><thead><tr><th>Model</th><th>Params</th><th>Exec.</th><th>FID ↓</th></tr></thead><tbody><tr><th scope="row">Dense</th><td>675M</td><td>28</td><td>2.27</td></tr><tr><th scope="row">TinyFusion</th><td>340M</td><td>14</td><td>3.73</td></tr><tr><th scope="row">TinyLoop</th><td>340M</td><td>29</td><td>2.76</td></tr></tbody></table>
-<a class="figure-link" id="open-architecture" href="#architecture">Explore the measured architecture <span aria-hidden="true">↘</span></a>
+<div class="headline-evidence motivation-card">
+<div class="figure-label">Motivation</div>
+<h2>Fewer weights.<br>Selective reuse.</h2>
+<figure class="motivation-figure"><img src="./assets/figures/motivation.svg" width="440" height="470" alt="Dense stores many blocks. Pruning keeps fewer weights but reduces quality. TinyLoop selectively reuses retained blocks to improve quality at the same parameter budget. The chart compares measured DiT-XL/2 and JiT-L/16 results." loading="eager"></figure>
+<a class="figure-link" id="open-architecture" href="#architecture">Explore selective reuse <span aria-hidden="true">↘</span></a>
 </div>
 <figure class="hero-gallery">
 <header><div class="figure-label"><span class="line-key"></span>Qwen-Image <span class="dot">·</span> Text-to-image</div><div class="hero-paging" hidden><button type="button" data-hero-step="-1" aria-label="Previous teaser prompt">‹</button><output id="hero-position">1 / 4</output><button type="button" id="hero-autoplay" aria-label="Pause slideshow" aria-pressed="true">Ⅱ</button><button type="button" data-hero-step="1" aria-label="Next teaser prompt">›</button></div></header>
