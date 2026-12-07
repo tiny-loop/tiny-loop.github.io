@@ -6,7 +6,7 @@
   font:normal 1.14rem/1.5 var(--serif);
   padding:3px 0 3px 18px;
   margin:22px 0;
-  border-left:3px solid #669ab5;
+  border-left:3px solid #ed7b3c;
   max-width:86ch;
 }
 
@@ -175,7 +175,7 @@
 
 .prompt-strip button[aria-pressed="true"] {
   border-color: var(--blue);
-  background: #e9f2f6;
+  background: #ffeddf;
   color: var(--ink);
 }
 

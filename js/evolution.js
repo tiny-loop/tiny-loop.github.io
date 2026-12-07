@@ -36,7 +36,7 @@ renderStage();
 const chart = byId('evo-chart');
 const range = byId('evo-iteration');
 const play = byId('evo-play');
-const colors = {2:'#91c5dd',3:'#28699a',4:'#17375b'};
+const colors = {2:'#f6b48c',3:'#c83b04',4:'#7c2d12'};
 const left = 35, top = 26, rowPitch = 17, plotTop = 207, plotBottom = 280;
 const y = total => plotBottom-(total-29)/(56-29)*(plotBottom-plotTop);
 let width, right, active = 0, timer;
@@ -61,7 +61,7 @@ function renderChart() {
   chart.innerHTML = '<svg viewBox="0 0 '+width+' 308" role="img" aria-label="DiT block applications and total executions over 5,000 search iterations">'+
     '<text class="evo-axis-title" x="0" y="11">Original block</text>'+marks+
     '<text class="evo-axis-title" x="0" y="188">Total executions</text><text class="evo-total" x="'+right+'" y="188" text-anchor="end"></text>'+
-    guides+'<polyline points="'+line+'" fill="none" stroke="#347397" stroke-width="2.5"/>'+ticks+
+    guides+'<polyline points="'+line+'" fill="none" stroke="#c83b04" stroke-width="2.5"/>'+ticks+
     '<path class="evo-cursor" stroke="#a43b3e" stroke-width="1.5" stroke-dasharray="3 3"/>'+
     '<circle class="evo-total-dot" r="4.5" fill="#a43b3e"/></svg>';
   updateFrame(active);

@@ -34,7 +34,7 @@ function plot(rows) {
   const xPos=v=>left+14+(v-xmin)/(xmax-xmin||1)*(right-left-28);
   const yPos=v=>bottom-(v-yLow)/(yHigh-yLow)*(bottom-top);
   const ticks=Array.from({length:4},(_,i)=>yLow+(yHigh-yLow)*i/3);
-  const guides=ticks.map(v=>'<line x1="'+left+'" y1="'+yPos(v)+'" x2="'+right+'" y2="'+yPos(v)+'" stroke="#d6e0e6"/><text x="'+(left-8)+'" y="'+(yPos(v)+4)+'" text-anchor="end">'+Number(v.toPrecision(3))+'</text>').join('');
+  const guides=ticks.map(v=>'<line x1="'+left+'" y1="'+yPos(v)+'" x2="'+right+'" y2="'+yPos(v)+'" stroke="#ffeddf"/><text x="'+(left-8)+'" y="'+(yPos(v)+4)+'" text-anchor="end">'+Number(v.toPrecision(3))+'</text>').join('');
   const xTicks=[...new Set(xs)].sort((a,b)=>a-b);
   const xt=xTicks.map((v,i)=>'<text x="'+xPos(v)+'" y="'+(bottom+19+(i>0 && xPos(v)-xPos(xTicks[i-1])<34?15:0))+'" text-anchor="middle">'+v+'</text>').join('');
   const marks=rows.map((r,i)=>{
