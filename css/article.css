@@ -971,3 +971,10 @@ tbody th {
 .action-secondary:hover {background:#e0edf5;border-color:#184e6d;}
 .action-icon {font-size:1.15rem;line-height:1;font-weight:700;}
 @media(max-width:600px) {.hero-actions {gap:10px!important;}.hero-actions .project-action {flex:1;min-width:0;}}
+
+.hero-images .hero-method-name {display:block;}
+.hero-images .hero-model-stats {display:flex;flex-wrap:wrap;gap:2px 10px;margin:4px 0 8px;font-size:.7rem;line-height:1.4;font-weight:400;color:var(--muted);}
+.hero-model-stats > span {white-space:nowrap;}
+.hero-model-stats strong {color:var(--ink);font-weight:650;font-variant-numeric:tabular-nums;}
+.hero-images [data-method="tinyloop"] .hero-model-stats strong {color:var(--blue);}
+@media(max-width:520px) {.hero-images .hero-model-stats {font-size:.62rem;gap:1px 6px;margin:3px 0 5px;}}

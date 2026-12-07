@@ -40,7 +40,7 @@ function showPrompt(delta) {
   for (const fig of document.querySelectorAll('.hero-images figure')) {
     const method=fig.dataset.method,img=fig.querySelector('img');
     img.src=r.images[method].preview;
-    img.alt=fig.querySelector('figcaption').textContent+' · '+r.images[method].alt;
+    img.alt=fig.querySelector('.hero-method-name').textContent+' · '+r.images[method].alt;
   }
   document.getElementById('hero-excerpt').textContent=excerpts[slug];
   document.getElementById('hero-position').textContent=(position+1)+' / '+samples.length;
