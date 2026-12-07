@@ -91,7 +91,6 @@ img {
   top:0;
   z-index:5;
   background:#fffffff8;
-  border-bottom:1px solid var(--line);
 }
 
 .mast-inner {
