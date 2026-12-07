@@ -113,8 +113,7 @@ function frame(now) {
   if (playing && inView && !document.hidden) {
     if (lastFrame) elapsed += Math.min(now - lastFrame, 100);
     if (elapsed >= duration) {
-      if (step < 2) select(step + 1);
-      else { elapsed = duration; setPlaying(false); }
+      select((step + 1) % panels.length);
     }
     draw(Math.min(elapsed / duration, 1));
     lastFrame = now;

@@ -40,6 +40,8 @@ const colors = {2:'#91c5dd',3:'#28699a',4:'#17375b'};
 const left = 35, top = 26, rowPitch = 17, plotTop = 207, plotBottom = 280;
 const y = total => plotBottom-(total-29)/(56-29)*(plotBottom-plotTop);
 let width, right, active = 0, timer;
+const evolutionMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let wantPlayback = !evolutionMotion.matches, evolutionVisible = false, stageTicks = 0;
 const x = i => left + i/(frames.length-1)*(right-left);
 const dotY = row => top+row*rowPitch;
 const fmt = n => n.toLocaleString('en-US');
@@ -82,19 +84,30 @@ function updateFrame(index) {
   marker.setAttribute('cy',y(frame.total));
   if (timer === undefined) play.textContent = index===frames.length-1 ? 'Replay search' : 'Play search';
 }
-function pause() {
+function pause(user = true) {
   clearInterval(timer);
   timer=undefined;
-  play.textContent=active===frames.length-1?'Replay search':'Play search';
+  if (user) wantPlayback = false;
+  play.textContent='Play search';
+  play.setAttribute('aria-pressed','false');
+}
+function syncPlayback() {
+  pause(false);
+  if (!wantPlayback || !evolutionVisible || document.hidden) return;
+  play.textContent='Pause';
+  play.setAttribute('aria-pressed','true');
+  timer=setInterval(()=>{
+    updateFrame((active+1) % frames.length);
+    if (++stageTicks >= 16) {
+      stageTicks = 0;
+      stage = (stage + 1) % steps.length;
+      renderStage();
+    }
+  },190);
 }
 play.addEventListener('click',()=>{
-  if (timer!==undefined) { pause();return; }
-  if (active===frames.length-1) updateFrame(0);
-  play.textContent='Pause';
-  timer=setInterval(()=>{
-    updateFrame(active+1);
-    if (active===frames.length-1) pause();
-  },190);
+  wantPlayback = !wantPlayback;
+  syncPlayback();
 });
 range.addEventListener('input',()=>{pause();updateFrame(Number(range.value)/100);});
 chart.addEventListener('click',event=>{
@@ -103,8 +116,17 @@ chart.addEventListener('click',event=>{
   pause();
   updateFrame(Math.max(0,Math.min(frames.length-1,Math.round((coordinate-left)/(right-left)*(frames.length-1)))));
 });
-document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();});
-window.addEventListener('pagehide',pause);
+document.addEventListener('visibilitychange',syncPlayback);
+window.addEventListener('pagehide',()=>pause(false));
+window.addEventListener('pageshow',syncPlayback);
 byId('evo-interactive').hidden=false;
 renderChart();
 new ResizeObserver(()=>{if(chart.clientWidth!==width)renderChart();}).observe(chart);
+
+new IntersectionObserver(entries => {
+  evolutionVisible = entries[0].isIntersecting;
+  syncPlayback();
+}, {threshold:.15}).observe(byId('evolution'));
+evolutionMotion.addEventListener('change', () => {
+  if (evolutionMotion.matches) { wantPlayback = false; syncPlayback(); }
+});
