@@ -51,9 +51,9 @@
     },
     {
       "id": "code",
-      "label": "Code — Coming Soon",
-      "availability": "pending",
-      "url": null,
+      "label": "Code",
+      "availability": "available",
+      "url": "https://github.com/GVCLab/TinyLoop",
       "audience": "public"
     }
   ]
