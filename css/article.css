@@ -1058,3 +1058,12 @@ tbody th {
 @media(max-width:1024px) and (min-width:761px) {.sensitivity-plots {grid-template-columns:1fr;}.sensitivity-native svg {max-height:280px;}}
 @media(max-width:520px) {.sensitivity-plots {grid-template-columns:1fr;gap:16px;}.sensitivity-native {padding:16px;}}
 @media(prefers-reduced-motion:reduce) {.sens-stem {animation:none!important;}.sens-loop-marker {transition:none;}}
+
+/* Evidence reads from the claim down to the native charts. */
+#evidence .evidence-layout {display:flex;flex-direction:column;align-items:stretch;gap:26px;}
+#evidence .evidence-text {max-width:850px;}
+#evidence .evidence-text h2 {max-width:none;}
+#evidence .evidence-text p {max-width:76ch;}
+#evidence .sensitivity-plots {grid-template-columns:1fr 1fr;gap:32px;}
+#evidence .sensitivity-native svg {max-height:340px;}
+@media(max-width:600px) {#evidence .sensitivity-plots {grid-template-columns:1fr;gap:20px;}}
