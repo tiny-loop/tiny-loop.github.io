@@ -1,0 +1,26 @@
+{
+  "source": "Figure 2",
+  "model": "JiT-L/16",
+  "protocol": "One recovery epoch per configuration; same initialization; improvement over no-loop baseline",
+  "blocks": [
+    {"id":0,"improvement":-74.92,"exact":true},
+    {"id":2,"improvement":-13.1,"exact":false},
+    {"id":5,"improvement":4.2,"exact":false},
+    {"id":7,"improvement":4.8,"exact":false},
+    {"id":9,"improvement":3.5,"exact":false},
+    {"id":11,"improvement":2.2,"exact":false},
+    {"id":12,"improvement":-2.5,"exact":false},
+    {"id":15,"improvement":5.3,"exact":false},
+    {"id":16,"improvement":2.4,"exact":false},
+    {"id":19,"improvement":1.7,"exact":false},
+    {"id":20,"improvement":10.22,"exact":true},
+    {"id":23,"improvement":0,"exact":false}
+  ],
+  "loopCounts": [
+    {"count":1,"improvement":0},
+    {"count":2,"improvement":10.22},
+    {"count":3,"improvement":13.18},
+    {"count":4,"improvement":13.45}
+  ],
+  "approximationNote":"Unlabelled block values are approximations traced from the original plot."
+}

@@ -15,6 +15,7 @@
 <link rel="stylesheet" href="./css/gallery.css">
 <script type="module" src="./js/article.js"></script>
 <script type="module" src="./js/motivation.js"></script>
+<script type="module" src="./js/sensitivity.js"></script>
 <script type="module" src="./js/method.js"></script>
 <script type="module" src="./js/architecture.js"></script>
 <script type="module" src="./js/evolution.js"></script>
@@ -64,9 +65,14 @@
 <section id="evidence" class="article-section tinted"><div class="section-shell">
 <div class="evidence-layout"><div class="evidence-text">
 <div class="section-kicker">Evidence</div><h2>Which blocks benefit from a second pass?</h2>
-<p>In a 12-block JiT-L/16 student, repeating just one block can improve generation quality or sharply degrade it. The block’s position matters.</p>
-<p>For block 20, the gain rises from <strong>+10.22</strong> FID points at two executions to <strong>+13.45</strong> at four. Repeating block 0 gives −74.92, beyond the plotted scale.</p>
-</div><figure class="source-figure"><a href="./assets/figures/sensitivity.png" aria-label="Open Figure 2 at full size"><img src="./assets/figures/sensitivity.png" alt="FID improvement over no looping. Repeating block 0 gives −74.92, off scale. For block 20, two, three and four executions give +10.22, +13.18 and +13.45." loading="lazy" width="1000" height="529"></a><figcaption><strong>Figure 2.</strong> One epoch per configuration with the same initialization. Higher values indicate greater FID improvement over the no-loop baseline.</figcaption></figure></div>
+<p>Same student. Repeat a different block. Quality can improve—or collapse.</p>
+<p>Block 20: <strong>+10.22 → +13.45</strong> as executions increase from 2 to 4. Block 0: <strong>−74.92</strong>.</p>
+</div><figure class="sensitivity-native" aria-label="Animated Figure 2">
+<div class="sensitivity-toolbar"><span class="figure-label">JiT-L/16 · FID improvement ↑</span><button type="button" id="sensitivity-play" aria-pressed="true">Pause</button></div>
+<div class="sensitivity-plots"><div><h3>Which block to repeat?</h3><div id="sensitivity-block-chart"></div><p id="sensitivity-block-readout" class="sensitivity-readout">Block 20 · +10.22</p></div><div><h3>How many executions?</h3><div id="sensitivity-loop-chart"></div><p id="sensitivity-loop-readout" class="sensitivity-readout">Block 20 · K = 2 · +10.22</p></div></div>
+<figcaption><strong>Figure 2.</strong> One epoch per configuration · same initialization. Unlabelled block values are traced approximations. <a href="./assets/figures/sensitivity.png">Original figure ↗</a></figcaption>
+<noscript><img src="./assets/figures/sensitivity.png" alt="Figure 2: block-wise and loop-count sensitivity" width="1000" height="529"></noscript>
+</figure></div>
 </div></section>
 <section id="method" class="article-section"><div class="section-shell">
 <div class="section-kicker">Method</div><h2>How TinyLoop works</h2>

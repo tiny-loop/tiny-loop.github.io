@@ -1030,3 +1030,31 @@ tbody th {
 /* Keep the hero focused on the animated concept. */
 .headline-evidence.motivation-card,
 .headline-evidence.motivation-card.is-compact {grid-template-rows:28px auto minmax(0,1fr) 30px 30px;}
+
+.sensitivity-native {margin:0;min-width:0;background:white;padding:20px;border-radius:16px;}
+.sensitivity-toolbar {display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:18px;}
+.sensitivity-toolbar .figure-label {font-size:.66rem;}
+.sensitivity-toolbar button {min-width:70px;}
+.sensitivity-plots {display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+.sensitivity-plots > div {min-width:0;}
+.sensitivity-plots h3 {font:600 .9rem var(--sans);margin:0 0 8px;}
+.sensitivity-native svg {display:block;width:100%;height:auto;overflow:visible;}
+.sensitivity-native svg text {font:12px var(--sans);fill:var(--muted);}
+.sens-grid {stroke:#e4ebef;}
+.sens-zero {stroke:#8ba3af;stroke-width:1.5;}
+.sens-stem {stroke-width:3;opacity:.35;}
+.sens-point {cursor:pointer;outline:none;}
+.sens-point circle {stroke:white;stroke-width:2;}
+.sens-point.is-active .sens-stem {stroke-width:5;opacity:1;stroke-dasharray:300;animation:sens-draw .65s ease-out;}
+.sens-point.is-active circle {r:7;stroke:#184e6d;stroke-width:2;}
+.sens-point:focus-visible circle {stroke:#125b85;stroke-width:4;}
+.sens-curve {fill:none;stroke:#8e78ba;stroke-width:3;}
+.sens-loop-marker {fill:#7860ad;stroke:white;stroke-width:3;transition:cx .5s,cy .5s;}
+.sens-point.is-active text {fill:#184e6d;font-weight:700;}
+.sensitivity-native .sensitivity-readout {font:600 .8rem/1.4 var(--sans);min-height:2.8em;margin:8px 0 4px;color:#215877;font-variant-numeric:tabular-nums;}
+.sensitivity-native figcaption {font-size:.72rem;color:var(--muted);line-height:1.5;margin-top:8px;}
+@keyframes sens-draw {from {stroke-dashoffset:300;}to {stroke-dashoffset:0;}}
+@media(min-width:761px) {.evidence-layout {grid-template-columns:minmax(230px,.72fr) minmax(0,1.28fr);gap:30px;}}
+@media(max-width:1024px) and (min-width:761px) {.sensitivity-plots {grid-template-columns:1fr;}.sensitivity-native svg {max-height:280px;}}
+@media(max-width:520px) {.sensitivity-plots {grid-template-columns:1fr;gap:16px;}.sensitivity-native {padding:16px;}}
+@media(prefers-reduced-motion:reduce) {.sens-stem {animation:none!important;}.sens-loop-marker {transition:none;}}
