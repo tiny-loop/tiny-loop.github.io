@@ -83,7 +83,7 @@ play.addEventListener('click', () => { playing = !playing; last = 0; updatePlay(
 stages.forEach((button, i) => button.addEventListener('click', () => { setPhase(i); playing = !motion.matches; last = 0; updatePlay(); }));
 new ResizeObserver(() => {
   const height = gallery.getBoundingClientRect().height;
-  if (height > 0) { card.style.setProperty('--gallery-height', `${height}px`); card.classList.toggle('is-compact', height < 340); }
+  if (height > 0) { card.style.setProperty('--gallery-height', `${height}px`); }
 }).observe(gallery);
 new IntersectionObserver(entries => { visible = entries[0].isIntersecting; last = 0; }, {threshold:.15}).observe(card);
 motion.addEventListener('change', () => { if (motion.matches) { playing = false; updatePlay(); } });

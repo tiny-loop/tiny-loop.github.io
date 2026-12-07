@@ -1026,3 +1026,7 @@ tbody th {
 .mot-loops text {text-anchor:middle;font-weight:700;}
 .mot-block.is-running rect {stroke:#593894;stroke-width:3;filter:drop-shadow(0 0 5px #9674d977);}
 [data-phase="2"] .mot-particle {fill:#b584ff;stroke:#fff;stroke-width:2.5;filter:drop-shadow(0 0 4px #593894);}
+
+/* Keep the hero focused on the animated concept. */
+.headline-evidence.motivation-card,
+.headline-evidence.motivation-card.is-compact {grid-template-rows:28px auto minmax(0,1fr) 30px 30px;}
