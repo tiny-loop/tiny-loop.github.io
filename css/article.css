@@ -1016,3 +1016,13 @@ tbody th {
 .motivation-card .figure-link {height:30px;min-height:30px;align-self:stretch;}
 .mot-heading button[aria-pressed] {color:var(--ink);background:transparent;border:0;}
 .motivation-card.is-compact {grid-template-rows:28px auto minmax(0,1fr) 30px 30px;}
+
+.mot-counters {opacity:0;}
+[data-phase="2"] .mot-counters {opacity:1;}
+.mot-counters text {font:600 12px var(--mono);fill:#7a7190;text-anchor:middle;}
+.mot-counters .is-counting {fill:#593894;font-weight:800;}
+.mot-loops path {stroke-width:2.5;}
+.mot-loops path.is-flowing {stroke:#593894;stroke-width:4;filter:drop-shadow(0 0 3px #9674d977);}
+.mot-loops text {text-anchor:middle;font-weight:700;}
+.mot-block.is-running rect {stroke:#593894;stroke-width:3;filter:drop-shadow(0 0 5px #9674d977);}
+[data-phase="2"] .mot-particle {fill:#b584ff;stroke:#fff;stroke-width:2.5;filter:drop-shadow(0 0 4px #593894);}
