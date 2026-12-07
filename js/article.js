@@ -45,6 +45,43 @@ function showPrompt(delta) {
   document.getElementById('hero-excerpt').textContent=excerpts[slug];
   document.getElementById('hero-position').textContent=(position+1)+' / '+samples.length;
 }
-for (const b of document.querySelectorAll('[data-hero-step]')) b.onclick=()=>showPrompt(Number(b.dataset.heroStep));
+for (const b of document.querySelectorAll('[data-hero-step]')) b.onclick=()=>{showPrompt(Number(b.dataset.heroStep)); scheduleSlide();};
 document.querySelector('.hero-paging').hidden=false;
 document.getElementById('open-gallery').onclick=()=>document.dispatchEvent(new CustomEvent('tinyloop:prompt',{detail:samples[position]}));
+
+
+const heroGallery = document.querySelector('.hero-gallery');
+const autoplay = document.getElementById('hero-autoplay');
+const slideMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let autoEnabled = !slideMotion.matches;
+let hovered = false, focused = false, heroInView = false, slideTimer;
+function updateAutoplay() {
+  autoplay.textContent = autoEnabled ? 'Ⅱ' : '▶';
+  autoplay.setAttribute('aria-label', autoEnabled ? 'Pause slideshow' : 'Play slideshow');
+  autoplay.setAttribute('aria-pressed', String(autoEnabled));
+}
+function scheduleSlide() {
+  clearTimeout(slideTimer);
+  if (!autoEnabled || hovered || focused || !heroInView || document.hidden) return;
+  slideTimer = setTimeout(() => { showPrompt(1); scheduleSlide(); }, 5000);
+}
+autoplay.addEventListener('click', () => { autoEnabled = !autoEnabled; updateAutoplay(); scheduleSlide(); });
+heroGallery.addEventListener('mouseenter', () => { hovered = true; scheduleSlide(); });
+heroGallery.addEventListener('mouseleave', () => { hovered = false; scheduleSlide(); });
+heroGallery.addEventListener('focusin', () => { focused = true; scheduleSlide(); });
+heroGallery.addEventListener('focusout', event => {
+  focused = heroGallery.contains(event.relatedTarget);
+  scheduleSlide();
+});
+document.addEventListener('visibilitychange', scheduleSlide);
+new IntersectionObserver(entries => { heroInView = entries[0].isIntersecting; scheduleSlide(); }, {threshold:.2}).observe(heroGallery);
+slideMotion.addEventListener('change', () => { if (slideMotion.matches) { autoEnabled = false; updateAutoplay(); scheduleSlide(); } });
+// Preload the small previews to keep the three comparisons in sync.
+for (const slug of samples) {
+  const record = qwen.find(row => row.slug === slug);
+  for (const method of ['qwenimage', 'tinyfusion', 'tinyloop']) {
+    const preview = new Image();
+    preview.src = record.images[method].preview;
+  }
+}
+updateAutoplay();
