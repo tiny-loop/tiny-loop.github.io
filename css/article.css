@@ -1079,3 +1079,11 @@ tbody th {
 .mot-heading button[aria-pressed] {background:transparent;color:#a93003;border:0;}
 .sens-loop-marker {fill:#fe4a04;}
 .sens-curve {stroke:#e9500c;}
+
+.results-tables {display:grid;gap:28px;margin-top:26px;}
+.results-tables .table-scroll {border:1px solid var(--line);border-radius:12px;background:white;padding:16px;}
+.results-tables table {width:100%;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.results-tables caption {text-align:left;font-weight:600;color:var(--ink);padding:0 0 14px;font-size:.88rem;}
+.results-tables tbody tr:last-child {background:#fff0e5;color:#a93003;font-weight:650;}
+.results-tables th:first-child {text-align:left;}
+@media(max-width:600px) {.results-tables .table-scroll {padding:12px;}.results-tables caption {white-space:normal;min-width:290px;}}
