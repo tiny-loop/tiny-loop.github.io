@@ -1,4 +1,5 @@
 import {loadData} from './shared.js';
+const masthead = document.querySelector('.masthead');
 const trigger = document.querySelector('.compact-nav');
 trigger.addEventListener('click', event => { if (event.target.closest('a')) trigger.open = false; });
 document.addEventListener('keydown', event => {
@@ -7,6 +8,11 @@ document.addEventListener('keydown', event => {
 const navLinks = [...document.querySelectorAll('.masthead nav a')];
 const sections = [...document.querySelectorAll('main > section[id]')];
 function setLocation() {
+  const visible = window.scrollY > 64;
+  masthead.classList.toggle('is-visible', visible);
+  masthead.inert = !visible;
+  masthead.setAttribute('aria-hidden', String(!visible));
+  if (!visible) trigger.open = false;
   const section = sections.filter(s => s.getBoundingClientRect().top <= 130).at(-1) ?? sections[0];
   navLinks.forEach(a => {
     if (a.hash === '#' + section.id) a.setAttribute('aria-current','location');

@@ -87,10 +87,27 @@ img {
 }
 
 .masthead {
-  position:sticky;
+  position:fixed;
   top:0;
+  inset-inline:0;
   z-index:5;
   background:#fffffff8;
+  visibility:hidden;
+  opacity:0;
+  transform:translateY(-100%);
+  pointer-events:none;
+  transition:transform .22s ease,opacity .22s ease,visibility .22s;
+}
+
+.masthead.is-visible {
+  visibility:visible;
+  opacity:1;
+  transform:translateY(0);
+  pointer-events:auto;
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .masthead {transition:none;}
 }
 
 .mast-inner {
