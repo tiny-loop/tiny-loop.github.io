@@ -979,9 +979,40 @@ tbody th {
 .hero-images [data-method="tinyloop"] .hero-model-stats strong {color:var(--blue);}
 @media(max-width:520px) {.hero-images .hero-model-stats {font-size:.62rem;gap:1px 6px;margin:3px 0 5px;}}
 
-.motivation-card {background:#f4f7fa;border-radius:14px;padding:22px;}
-.motivation-card h2 {font-size:clamp(28px,2.8vw,40px);margin:12px 0 16px;}
-.motivation-figure {margin:0;width:100%;}
-.motivation-figure img {display:block;width:100%;height:auto;}
-.motivation-card .figure-link {margin-top:12px;font-size:.86rem;}
-@media(max-width:520px) {.headline-evidence.motivation-card {display:flex;padding:16px;}.motivation-card h2 {font-size:29px;}.motivation-card .figure-link {margin-top:12px;}.hero-gallery {grid-row:auto;}.motivation-card {grid-row:auto;}}
+
+/* The motivation shares the carousel's measured height. */
+.opening {align-items:start;}
+.headline-evidence.motivation-card {display:grid;grid-template-rows:20px auto minmax(0,1fr) 28px minmax(0,1.15fr) 24px;gap:5px;width:100%;height:var(--gallery-height,390px);min-height:0;padding:12px 14px;background:#f4f7fa;border-radius:14px;overflow:hidden;}
+.mot-heading {display:flex;justify-content:space-between;align-items:center;}
+.mot-heading button {min-height:28px;min-width:28px;padding:0;border:0;background:transparent;font-size:.85rem;}
+.motivation-card h2 {font:normal clamp(23px,2.2vw,32px)/1.08 var(--serif);letter-spacing:-.04em;margin:0;}
+.mot-scene {min-height:0;display:flex;align-items:center;}
+.mot-scene svg {display:block;width:100%;height:100%;overflow:visible;}
+.mot-block {transition:transform .75s ease,opacity .6s;}
+.mot-block rect {fill:white;stroke:#9db3c0;stroke-width:1.5;transition:fill .5s,stroke .5s;}
+.mot-block text {font:15px var(--serif);fill:#29485b;text-anchor:middle;}
+.mot-route {stroke:#b3c5cf;fill:none;stroke-width:2;}
+.mot-loops {opacity:0;transition:opacity .5s;}
+.mot-loops path {stroke:#7860ad;fill:none;stroke-width:2;}
+.mot-loops text {font:12px var(--sans);fill:#7860ad;}
+[data-phase="2"] .mot-loops {opacity:1;}
+[data-phase="2"] .mot-block rect {fill:#ede7f9;stroke:#8e78ba;}
+.mot-block.is-running rect {fill:#7860ad;stroke:#7860ad;}
+.mot-block.is-running text {fill:white;}
+.mot-scene-note {text-anchor:middle;font:12px var(--sans);fill:var(--muted);}
+.mot-particle {fill:#2c8396;stroke:white;stroke-width:2;}
+.mot-stages {display:flex;gap:5px;}
+.mot-stages button {flex:1;min-width:0;min-height:30px;padding:4px 2px;font-size:.7rem;border-radius:6px;}
+.motivation-figure {margin:0;min-height:0;width:100%;}
+.motivation-figure img {display:block;width:100%;height:100%;object-fit:contain;}
+.motivation-card .figure-link {min-height:28px;margin:0;font-size:.78rem;}
+@media(max-width:760px) {.headline-evidence.motivation-card {height:var(--gallery-height,360px);max-height:410px;grid-row:auto;}.hero-gallery {grid-row:auto;}}
+@media(prefers-reduced-motion:reduce) {.mot-block,.mot-loops {transition:none;}}
+
+.motivation-card.is-compact {grid-template-rows:20px auto minmax(0,1fr) 28px 24px;}
+.motivation-card.is-compact .motivation-figure {display:none;}
+.headline-evidence.motivation-card {grid-template-rows:28px auto minmax(0,1fr) 30px minmax(0,1.15fr) 30px;}
+.mot-scene,.motivation-figure {height:100%;align-self:stretch;overflow:hidden;}
+.motivation-card .figure-link {height:30px;min-height:30px;align-self:stretch;}
+.mot-heading button[aria-pressed] {color:var(--ink);background:transparent;border:0;}
+.motivation-card.is-compact {grid-template-rows:28px auto minmax(0,1fr) 30px 30px;}
