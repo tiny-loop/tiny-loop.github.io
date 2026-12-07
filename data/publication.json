@@ -3,11 +3,15 @@
   "authors": [
     {
       "name": "Bochong Zhang",
-      "affiliation": 1
+      "affiliation": [
+        1,
+        5
+      ]
     },
     {
       "name": "Peng-Tao Jiang",
-      "affiliation": 2
+      "affiliation": 2,
+      "corresponding": true
     },
     {
       "name": "Chengcheng Liu",
@@ -31,15 +35,16 @@
     },
     {
       "name": "Xiaodong Cun",
-      "affiliation": 5
+      "affiliation": 5,
+      "corresponding": true
     }
   ],
   "affiliations": [
     "Fudan University",
-    "Vivo",
+    "vivo BlueImage Lab",
     "Macquarie University",
     "University of Macau",
-    "Great Bay University"
+    "GVC Lab, Great Bay University"
   ],
   "resources": [
     {
@@ -56,5 +61,6 @@
       "url": "https://github.com/GVCLab/TinyLoop",
       "audience": "public"
     }
-  ]
+  ],
+  "project_url": "https://tiny-loop.github.io/"
 }

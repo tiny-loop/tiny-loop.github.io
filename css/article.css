@@ -944,3 +944,16 @@ tbody th {
 }
 
 .compact-nav:not([open]) nav { display: none; }
+
+/* Prominent project resources and paper author details. */
+.author-note {margin:0 0 22px;font-size:.82rem;color:var(--muted);}
+.hero-actions {gap:12px;}
+.project-action {display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:50px;min-width:132px;padding:11px 22px;border:1.5px solid #184e6d;border-radius:8px;font:650 1rem/1.3 var(--sans);text-decoration:none;transition:background .15s,color .15s;}
+.action-primary {background:#184e6d;color:#fff;box-shadow:0 3px 8px #184e6d20;}
+.action-primary:hover {background:#103b55;color:#fff;border-color:#103b55;}
+.action-secondary {background:#f0f6fa;color:#184e6d;}
+.action-secondary:hover {background:#e0edf5;border-color:#184e6d;}
+.action-icon {font-size:1.15rem;line-height:1;font-weight:700;}
+.project-address {margin:14px 0 0;color:var(--muted);font-size:.83rem;}
+.project-address a {font-weight:600;}
+@media(max-width:600px) {.hero-actions {gap:10px!important;}.hero-actions .project-action {flex:1;min-width:0;}.author-note {margin-bottom:16px;}.project-address {font-size:.78rem;}}
