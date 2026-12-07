@@ -129,3 +129,26 @@
 .method-panel [role="status"]:empty {
   display: none;
 }
+
+/* Sequential diagram explanation. */
+.method-playback {display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0 0;}
+.method-playback #method-play {background:#184e6d;color:#fff;border-color:#184e6d;min-width:154px;}
+.animation-note {color:var(--muted);font-size:.76rem;}
+.method-progress {flex-basis:100%;height:3px;background:#e5edf2;border-radius:3px;overflow:hidden;margin-top:8px;}
+.method-progress span {display:block;width:0;height:100%;background:var(--blue);}
+.method-tabs {margin-top:16px;}
+.method-diagram .diagram-block,.method-diagram [data-application],.method-diagram [data-supervision] {transition:opacity .5s,filter .35s;}
+.method-diagram .anim-discard {opacity:.12;}
+.method-diagram .anim-wait {opacity:.18;}
+.method-diagram .anim-active rect {fill:#25668f;stroke:#123f5b;stroke-width:3;}
+.method-diagram .anim-active text {fill:white;}
+.method-diagram .anim-active .diagram-note {fill:#184e6d;}
+.method-diagram .anim-signal path {stroke:#107e93;stroke-width:4;stroke-dasharray:6 4;}
+.method-diagram .anim-signal text {fill:#107e93;font-weight:700;}
+.method-panel {min-height:310px;}
+.method-panel figure {border:0;border-radius:14px;padding:22px;}
+.method-panel > div > p:first-of-type {font-size:1.12rem;max-width:38ch;}
+@media(max-width:760px) {.method-panel {min-height:0;}.method-panel figure {padding:12px;}.animation-note {flex-basis:100%;}}
+@media(prefers-reduced-motion:reduce) {.method-diagram * {transition:none!important;}}
+
+.flow-dot {fill:#0b8ca4;stroke:white;stroke-width:2;pointer-events:none;opacity:0;}
