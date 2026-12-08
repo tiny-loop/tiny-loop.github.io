@@ -49,10 +49,10 @@
   "resources": [
     {
       "id": "paper",
-      "label": "Paper",
-      "availability": "local-review",
-      "url": null,
-      "audience": "local"
+      "label": "arXiv",
+      "availability": "available",
+      "url": "https://arxiv.org/abs/2612.10823",
+      "audience": "public"
     },
     {
       "id": "code",

@@ -629,7 +629,9 @@ tbody th {
 }
 
 .reference-text {
-  font-family:var(--serif);
+  font: .88rem/1.6 var(--mono);
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
 }
 
 .footer {
